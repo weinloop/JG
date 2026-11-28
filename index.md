@@ -3,7 +3,7 @@ layout: home
 
 hero:
   name: JG Hub
-  text: 架构师备考知识库
+  text: 知识库
   tagline: 综合 · 案例 · 论文
   actions:
     - theme: brand
