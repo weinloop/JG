@@ -4,7 +4,6 @@ layout: home
 hero:
   name: JG Hub
   text: 知识库
-  tagline: 综合 · 案例 · 论文
   actions:
     - theme: brand
       text: 进入论文素材
