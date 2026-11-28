@@ -35,7 +35,7 @@ function collectMarkdown(dir, urlPrefix) {
     } else if (entry.name.endsWith('.md')) {
       result.push({
         text: stripMd(entry.name),
-        link: `${urlPrefix}${stripMd(entry.name)}`
+        link: `${urlPrefix}${stripMd(entry.name)}.html`
       })
     }
   }
