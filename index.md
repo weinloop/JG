@@ -6,11 +6,14 @@ hero:
   text: 知识库
   actions:
     - theme: brand
-      text: 进入论文素材
+      text: 综合
+      link: /综合/
+    - theme: brand
+      text: 案例
+      link: /案例/
+    - theme: brand
+      text: 论文
       link: /论文/
-    - theme: alt
-      text: 查看通用模板
-      link: /论文/通用模板/
 
 features:
   - icon: 🧩
