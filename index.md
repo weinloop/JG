@@ -8,10 +8,31 @@ hero:
     - theme: brand
       text: 综合精讲
       link: /综合/精讲/
+    - theme: brand
+      text: 综合
+      link: /综合/
+    - theme: brand
+      text: 案例
+      link: /案例/
+    - theme: brand
+      text: 论文
+      link: /论文/
 
 features:
   - icon: 🧠
     title: 综合精讲
-    details: 系统架构设计师综合知识知识点精讲，按章节查阅；当前已收录第01章、第02章。
+    details: 系统架构设计师综合知识知识点精讲，按章节查阅；当前已收录第01～04章。
     link: /综合/精讲/
+  - icon: 🧩
+    title: 综合
+    details: 综合知识沉淀与摘记，按主题持续积累。
+    link: /综合/
+  - icon: 📝
+    title: 案例
+    details: 案例分析素材与答题框架，按专题归类。
+    link: /案例/
+  - icon: ✍️
+    title: 论文
+    details: 论文模板、核心场景素材与成稿沉淀。
+    link: /论文/
 ---
