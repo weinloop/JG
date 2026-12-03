@@ -20,6 +20,9 @@ hero:
     - theme: brand
       text: 论文精简
       link: /论文/论稿/背诵精简版
+    - theme: brand
+      text: EN
+      link: /EN/
 
 features:
   - icon: 🧠

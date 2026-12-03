@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 
 const configDir = path.dirname(fileURLToPath(import.meta.url))
 const projectRoot = path.resolve(configDir, '..')
-const sections = ['综合', '案例', '论文']
+const sections = ['综合', '案例', '论文', 'EN']
 
 function stripMd(name) {
   return name.replace(/\.md$/, '')
@@ -51,7 +51,7 @@ export default defineConfig({
   lang: 'zh-CN',
   title: 'JG Hub',
   base: process.env.VITEPRESS_BASE || '/',
-  description: '综合 · 案例 · 论文 知识库',
+  description: '综合 · 案例 · 论文 · EN 知识库',
   lastUpdated: true,
   themeConfig: {
     search: { provider: 'local' },
