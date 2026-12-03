@@ -1,5 +1,7 @@
 # The Threshold of Trust
 
+> **In brief:** Volunteers restoring an old archive discover that careful, honest work builds trust more lasting than any fixed rule.
+
 No rule is **hard and fast** when strangers learn to trust. In an old archive, a small **fellowship** of volunteers faced a **complex** task: to **unify** twelve years of handwritten notes before the building closed. At the **threshold**, the boxes looked endless.
 
 At first, each fix seemed a **trifle** — a date, a name. But corrections began to **radiate** through the collection. One place name uncovered a photograph; the photograph led to a letter; the letter found a family waiting for decades. Like a single **molecule** in a solution, one honest record changed the character of everything around it.

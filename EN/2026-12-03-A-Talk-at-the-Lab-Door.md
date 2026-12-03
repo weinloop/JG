@@ -1,5 +1,7 @@
 # A Talk at the Lab Door
 
+> **In brief:** A student and her mentor debate whether to discard unusual data, and agree that respecting small differences is what makes science trustworthy.
+
 **Maya:** I'm at the **threshold** of giving up. These results won't **unify** into one pattern.
 
 **Dr. Lin:** Good. A **complex** result is not a failed one. Is there a **hard and fast** rule that data must look clean?
