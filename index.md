@@ -17,6 +17,9 @@ hero:
     - theme: brand
       text: 论文
       link: /论文/
+    - theme: brand
+      text: 论文精简
+      link: /论文/论稿/背诵精简版
 
 features:
   - icon: 🧠
@@ -35,4 +38,8 @@ features:
     title: 论文
     details: 论文模板、核心场景素材与成稿沉淀。
     link: /论文/
+  - icon: 🎯
+    title: 论文精简
+    details: 八篇论稿过渡段与正文的核心背诵版，含三论点速记口诀与四格背诵骨架。
+    link: /论文/论稿/背诵精简版
 ---
