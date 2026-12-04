@@ -2,7 +2,7 @@
 
 > **In brief:** An engineer and a reviewer discuss how far to trust a large language model that writes code, tests, and explanations for them.
 
-<audio controls preload="metadata" controlsList="nodownload" src="/EN/audio/2026-12-03-A-Review-with-the-Model.mp3">Your browser does not support the audio element.</audio>
+<audio controls preload="metadata" controlsList="nodownload" src="./audio/2026-12-03-A-Review-with-the-Model.mp3">Your browser does not support the audio element.</audio>
 
 **Dev:** The model finished the feature in ten minutes. Can we merge it?
 
