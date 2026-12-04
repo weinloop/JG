@@ -2,7 +2,7 @@
 
 > **In brief:** A development team learns to treat a large language model as a careful partner, not an oracle, while shipping a difficult release.
 
-**Audio:** [Male voice MP3](/EN/audio/2026-12-03-The-Pair-Programmer.mp3)
+<audio controls preload="metadata" controlsList="nodownload" src="/EN/audio/2026-12-03-The-Pair-Programmer.mp3">Your browser does not support the audio element.</audio>
 
 Our team had no **hard and fast** rule for using the new large model, only a **threshold** we dared not cross: no generated code went live without a human reading it. The **fellowship** was small — two engineers, one tester, and a chat window that never slept.
 

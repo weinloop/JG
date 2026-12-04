@@ -2,7 +2,7 @@
 
 > **In brief:** Two volunteers pause during a long flood rescue and find that humility and small corrections are what keep them moving forward.
 
-**Audio:** [Male A / Female B MP3](/EN/audio/2026-12-04-One-More-Stroke.mp3)
+<audio controls preload="metadata" controlsList="nodownload" src="/EN/audio/2026-12-04-One-More-Stroke.mp3">Your browser does not support the audio element.</audio>
 
 **Lin:** The rain is **harsh**, and we're not **versed** in this kind of work. Should we stop?
 
