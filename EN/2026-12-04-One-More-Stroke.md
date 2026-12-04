@@ -2,6 +2,8 @@
 
 > **In brief:** Two volunteers pause during a long flood rescue and find that humility and small corrections are what keep them moving forward.
 
+**Audio:** [Male A / Female B MP3](/EN/audio/2026-12-04-One-More-Stroke.mp3)
+
 **Lin:** The rain is **harsh**, and we're not **versed** in this kind of work. Should we stop?
 
 **Mara:** We can **alter** the plan, but not the goal. The **humble** truth is that we are learning as we go.

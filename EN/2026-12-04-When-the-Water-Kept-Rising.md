@@ -2,6 +2,8 @@
 
 > **In brief:** During a flood rescue, a small team learns that steady, modest effort — not heroics — is how you keep moving through hardship.
 
+**Audio:** [Male voice MP3](/EN/audio/2026-12-04-When-the-Water-Kept-Rising.mp3)
+
 The rain was **harsh**, and the village road had become a river. Our **humble** leader, a shopkeeper with no uniform, asked us to **evacuate** the last houses before dark. I was not **versed** in rescue work, but I could **paddle** a borrowed boat, so I took the front seat.
 
 At the crossing, someone made an **uncalled-for** joke about our old maps. No one laughed. We stopped to **orientate** ourselves by the church roof. A woman on the bank called out that her **kin** were still upstairs, and her child needed an **antibiotic**.

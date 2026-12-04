@@ -1,0 +1,10 @@
+# EN listening audio
+
+MP3 files for the essays in `hub/EN`. All files are mono, 24 kHz, 48 kbps, so they stay small for GitHub storage.
+
+| File | Type | Voices |
+| --- | --- | --- |
+| `2026-12-03-The-Pair-Programmer.mp3` | story | male (en-US-AndrewNeural) |
+| `2026-12-03-A-Review-with-the-Model.mp3` | dialogue | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
+| `2026-12-04-When-the-Water-Kept-Rising.mp3` | story | male (en-US-AndrewNeural) |
+| `2026-12-04-One-More-Stroke.mp3` | dialogue | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |

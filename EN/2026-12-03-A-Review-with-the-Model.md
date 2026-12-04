@@ -2,6 +2,8 @@
 
 > **In brief:** An engineer and a reviewer discuss how far to trust a large language model that writes code, tests, and explanations for them.
 
+**Audio:** [Male A / Female B MP3](/EN/audio/2026-12-03-A-Review-with-the-Model.mp3)
+
 **Dev:** The model finished the feature in ten minutes. Can we merge it?
 
 **Reviewer:** There is no **hard and fast** answer. A generated patch is a **trifle** compared with the **complex** system around it.
