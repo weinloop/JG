@@ -2,7 +2,7 @@
 
 > **In brief:** During a flood rescue, a small team learns that steady, modest effort — not heroics — is how you keep moving through hardship.
 
-<audio controls preload="metadata" controlsList="nodownload" src="/EN/audio/2026-12-04-When-the-Water-Kept-Rising.mp3">Your browser does not support the audio element.</audio>
+<audio controls preload="metadata" controlsList="nodownload" src="./audio/2026-12-04-When-the-Water-Kept-Rising.mp3">Your browser does not support the audio element.</audio>
 
 The rain was **harsh**, and the village road had become a river. Our **humble** leader, a shopkeeper with no uniform, asked us to **evacuate** the last houses before dark. I was not **versed** in rescue work, but I could **paddle** a borrowed boat, so I took the front seat.
 
