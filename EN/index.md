@@ -6,5 +6,7 @@ A small collection of English essays built around selected vocabulary.
 - [2026-12-03 · A Review with the Model](/EN/2026-12-03-A-Review-with-the-Model) — a dialogue about how far to trust AI-generated code.
 - [2026-12-04 · When the Water Kept Rising](/EN/2026-12-04-When-the-Water-Kept-Rising) — a flood rescue story about steady effort in hardship.
 - [2026-12-04 · One More Stroke](/EN/2026-12-04-One-More-Stroke) — a dialogue about keeping going when the work feels too hard.
+- [2026-12-07 · Before the Singularity](/EN/2026-12-07-Before-the-Singularity) — a story about preparing for AI singularity with human judgment.
+- [2026-12-07 · At the Edge](/EN/2026-12-07-At-the-Edge) — a dialogue about keeping human checks near the singularity.
 
 Left sidebar lists all essays in this directory automatically.
