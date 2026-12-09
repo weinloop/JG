@@ -16,3 +16,5 @@ MP3 files for the essays in `hub/EN`. All files are mono, 24 kHz, 48 kbps, so th
 | `2026-12-05-The-First-Coin.mp3` | dialogue | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
 | `2026-12-06-The-Holiday-We-Planned.mp3` | story | male (en-US-AndrewNeural) |
 | `2026-12-06-A-Free-Day.mp3` | dialogue | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
+| `2026-12-09-The-Long-Way-Home.mp3` | story | male (en-US-AndrewNeural) |
+| `2026-12-09-Taking-the-Long-Way.mp3` | dialogue | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |

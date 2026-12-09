@@ -14,5 +14,7 @@ A small collection of English essays built around selected vocabulary.
 - [2026-12-07 · At the Edge](/EN/2026-12-07-At-the-Edge) — a dialogue about keeping human checks near the singularity.
 - [2026-12-08 · The Inventory](/EN/2026-12-08-The-Inventory) — a story about turning a layoff into a clear list of strengths.
 - [2026-12-08 · After the Notice](/EN/2026-12-08-After-the-Notice) — a dialogue about facing job loss with rest and steady effort.
+- [2026-12-09 · The Long Way Home](/EN/2026-12-09-The-Long-Way-Home) — a story about a rain-wrecked detour turning into an unexpected odyssey.
+- [2026-12-09 · Taking the Long Way](/EN/2026-12-09-Taking-the-Long-Way) — a dialogue about choosing to notice rather than plan when the route changes.
 
 Left sidebar lists all essays in this directory automatically.
