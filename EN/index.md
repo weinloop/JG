@@ -16,5 +16,7 @@ A small collection of English essays built around selected vocabulary.
 - [2026-12-08 · After the Notice](/EN/2026-12-08-After-the-Notice) — a dialogue about facing job loss with rest and steady effort.
 - [2026-12-09 · The Long Way Home](/EN/2026-12-09-The-Long-Way-Home) — a story about a rain-wrecked detour turning into an unexpected odyssey.
 - [2026-12-09 · Taking the Long Way](/EN/2026-12-09-Taking-the-Long-Way) — a dialogue about choosing to notice rather than plan when the route changes.
+- [2026-12-10 · The Trail to Parliament](/EN/2026-12-10-The-Trail-to-Parliament) — a story in very simple sentences about an amateur reporter and an old trail.
+- [2026-12-10 · One Page for Parliament](/EN/2026-12-10-One-Page-for-Parliament) — a dialogue in very simple sentences about finding a small true story.
 
 Left sidebar lists all essays in this directory automatically.
