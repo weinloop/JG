@@ -44,7 +44,9 @@ function collectMarkdown(dir, urlPrefix) {
 }
 
 function sectionSidebar(section) {
-  return collectMarkdown(path.join(projectRoot, section), `/${section}/`)
+  const items = collectMarkdown(path.join(projectRoot, section), `/${section}/`)
+  if (section === 'EN') items.reverse()
+  return items
 }
 
 export default defineConfig({
