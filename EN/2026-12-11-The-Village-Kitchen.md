@@ -1,16 +1,32 @@
 # The Village Kitchen
 
-> **In brief:** After an extreme storm, a rural village votes to open a shared kitchen, where one woman's latent gift turns plain food into delectable meals and slowly eases the trauma.
+> **In brief:** A teacher introduces ten new words through one connected story about a village that rebuilds after a storm — each word explained with its meaning and when to use it.
 
 <audio controls preload="metadata" controlsList="nodownload" src="./audio/2026-12-11-The-Village-Kitchen.mp3">Your browser does not support the audio element.</audio>
 
-The storm was **extreme**. Rain fell for three days, and the river carried away the little bridge. In the **rural** village, nobody slept. By morning the **trauma** was plain to see: flooded fields, a broken roof, and a thin **herd** of cows standing in the mud.
+Today we will learn ten new words. We will not study them as a list. We will follow one story, and meet each word along the way. The story is about a small village after a big storm.
 
-The villagers gathered under the tin roof of the school. They did not wait for a hero or a handout. They used **democracy** — one voice, one vote — to choose a first small step: a shared kitchen.
+First, **extreme**. The storm was extreme. Extreme means very great or very severe. We use it for weather, pain, or effort — extreme heat, extreme cold, an extreme answer.
 
-Mara had a **latent** gift. She had never cooked for more than her own family, but she **readily** said yes. Each morning she walked to the **herd**, learned to **extract** cream from the fresh milk, and stirred it into a great pot. She added beans and a little salt. The smell was **delectable**. People who had not spoken in days queued for a bowl.
+The village was **rural**. Rural means of the countryside, not the city. We say rural life, rural roads, a rural school.
 
-Slowly the kitchen became the heart of the village. As cold weather **set in**, the pot never went cold. The **trauma** did not vanish, but it grew lighter with every shared meal. Mara's quiet gift had taken root — a habit of care meant to outlast the storm.
+The flood left **trauma**. Trauma is deep emotional pain after a shocking event. We use it for people after an accident, a loss, or a disaster.
+
+On the farm stood a **herd**. A herd is a group of animals kept together — a herd of cows, a herd of sheep.
+
+How did the village decide what to do? They used **democracy**. Democracy means the people share the power to decide. We use it for countries, clubs, and meetings — a democratic vote.
+
+Mara had a **latent** skill. Latent means present but hidden, not yet active. We say latent talent, latent risk, a latent problem.
+
+She **readily** said yes. Readily means willingly, without hesitation. We say readily agree, readily help, readily available.
+
+She went to the herd to **extract** cream. To extract means to draw something out of something else. We extract milk from a cow, juice from fruit, or data from a file.
+
+The soup was **delectable**. Delectable means very pleasant to taste, delicious. We use it for food — a delectable cake, a delectable meal.
+
+Finally, as winter **set in**, the kitchen stayed warm. Set in means to begin and seem likely to continue. We say winter set in, darkness set in, or a habit set in.
+
+Now you have met all ten words in one story. The storm was extreme, the village was rural, and the trauma was heavy. But with democracy, a latent skill, and a ready hand, the villagers extracted cream and made a delectable meal as winter set in.
 
 ## Word check (US pronunciation)
 

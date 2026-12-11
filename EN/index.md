@@ -1,9 +1,9 @@
 # EN
 
-A small collection of English essays built around selected vocabulary. Words are introduced through a themed, connected story.
+A small collection of English lessons built around selected vocabulary. Each piece introduces ten new words — meaning and real-life usage — strung together in one themed, connected teaching story.
 
-- [2026-12-11 · The Village Kitchen](/EN/2026-12-11-The-Village-Kitchen) — a story about a rural village that opens a shared kitchen after a storm.
-- [2026-12-11 · A Bowl Together](/EN/2026-12-11-A-Bowl-Together) — a dialogue about the vote, the cooking, and healing one bowl at a time.
+- [2026-12-11 · The Village Kitchen](/EN/2026-12-11-The-Village-Kitchen) — a teacher-style lesson introducing ten words through a village rebuilding after a storm.
+- [2026-12-11 · A Bowl Together](/EN/2026-12-11-A-Bowl-Together) — a teacher–student dialogue explaining ten words, one by one, in the same story.
 - [2026-12-10 · The Trail to Parliament](/EN/2026-12-10-The-Trail-to-Parliament) — a story in very simple sentences about an amateur reporter and an old trail.
 - [2026-12-10 · One Page for Parliament](/EN/2026-12-10-One-Page-for-Parliament) — a dialogue in very simple sentences about finding a small true story.
 - [2026-12-09 · The Long Way Home](/EN/2026-12-09-The-Long-Way-Home) — a story about a rain-wrecked detour turning into an unexpected odyssey.
