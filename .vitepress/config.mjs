@@ -25,6 +25,7 @@ function collectMarkdown(dir, urlPrefix) {
     if (entry.isDirectory()) {
       const children = collectMarkdown(fullPath, `${urlPrefix}${entry.name}/`)
       if (children.length > 0) {
+        if (entry.name === '每日一练') children.reverse()
         result.push({
           text: entry.name,
           collapsible: true,
