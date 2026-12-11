@@ -1,32 +1,52 @@
 # One Page for Parliament
 
-> **In brief:** A and B walk an old trail in the heat. A is an amateur. They find one small story and take it to parliament.
+> **In brief:** In a teacher–student dialogue, ten words are explained one by one on an old trail — each with its meaning and an example of use.
 
 <audio controls preload="metadata" controlsList="nodownload" src="./audio/2026-12-10-One-Page-for-Parliament.mp3">Your browser does not support the audio element.</audio>
 
-**A:** This **trail** is **indigenous**. People walked it long ago.
+**A:** Let us learn ten new words through one story. I will explain each one, and you say it back in your own words.
 
-**B:** I have a **thermometer**. It says forty degrees.
+**A:** This trail is **indigenous**. **Indigenous** means belonging to the first people of a place. We say indigenous people; indigenous plants.
 
-**A:** The sun will **saturate** my shirt.
+**B:** So **indigenous** is the word for that idea. I will remember it.
 
-**B:** Do not stop. We will **get nowhere** if we stop.
+**A:** **Parliament** needs true words, not prestige. **Parliament** means a group of people who make the laws. We say speak to parliament; a member of parliament.
 
-**A:** My notes are **nowhere** to be found. I lost them.
+**B:** So **parliament** is the word for that idea. I will remember it.
 
-**B:** Then write again. Use small words.
+**A:** My story has no **prestige**. **Prestige** means great respect from other people. We say a story with prestige; gain prestige.
 
-**A:** Will the heat **attack** us?
+**B:** So **prestige** is the word for that idea. I will remember it.
 
-**B:** No. Walk slow. Drink water.
+**A:** This **trail** is old. **Trail** means a path through the land. We say an old trail; walk a trail.
 
-**A:** I am an **amateur**. My story has no **prestige**.
+**B:** So **trail** is the word for that idea. I will remember it.
 
-**B:** **Parliament** needs true words. Not prestige.
+**A:** I have a **thermometer**. It says forty degrees. **Thermometer** means a tool that shows how hot or cold something is. We say a thermometer reads 40; check the thermometer.
 
-**A:** Then I will write one page.
+**B:** So **thermometer** is the word for that idea. I will remember it.
 
-**B:** Good. That is enough.
+**A:** I am an **amateur**. **Amateur** means a person who does something for fun, not for pay. We say an amateur reporter; an amateur cook.
+
+**B:** So **amateur** is the word for that idea. I will remember it.
+
+**A:** We will **get nowhere** if we stop. **Get nowhere** means to make no progress. We say get nowhere; get nowhere fast.
+
+**B:** So **get nowhere** is the word for that idea. I will remember it.
+
+**A:** The sun will **saturate** my shirt. **Saturate** means to make something very wet. We say saturate the cloth; sweat saturated his shirt.
+
+**B:** So **saturate** is the word for that idea. I will remember it.
+
+**A:** My notes are **nowhere** to be found. **Nowhere** means in no place. We say nowhere near; go nowhere.
+
+**B:** So **nowhere** is the word for that idea. I will remember it.
+
+**A:** Will the heat **attack** us? **Attack** means to come at someone and hurt them. We say the heat attacked him; attack a problem.
+
+**B:** So **attack** is the word for that idea. I will remember it.
+
+**A:** Let us review them all. We use **indigenous** for original peoples, **parliament** for the law-making group, **prestige** for respect, **trail** for a path, **thermometer** for measuring heat, **amateur** for doing something for fun, **get nowhere** for no progress, **saturate** for making wet, **nowhere** for no place, and **attack** for coming at and hurting.
 
 ## Word check (US pronunciation)
 

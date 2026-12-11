@@ -1,24 +1,52 @@
 # The First Coin
 
-> **In brief:** Two friends compare notes on earning a first profit: test demand early, ignore loud opinions, and let small sales add up.
+> **In brief:** In a teacher–student dialogue, ten words are explained one by one through the story of a first small sale — each with its meaning and an example of use.
 
 <audio controls preload="metadata" controlsList="nodownload" src="./audio/2026-12-05-The-First-Coin.mp3">Your browser does not support the audio element.</audio>
 
-**A:** I want my first bucket of gold, but every plan feels too big.
+**A:** Let us learn ten new words through one story. I will explain each one, and you say it back in your own words.
 
-**B:** Start before **dawn**, when opportunities **abound** and rent is cheap. Sell one thing you can carry.
+**A:** We set up before **dawn**. **Dawn** means the time of day when light first appears; the beginning of something. We say at dawn; the dawn of a new day.
 
-**A:** I hate the idea of having to **hawk** on a street corner.
+**B:** So **dawn** is the word for that idea. I will remember it.
 
-**B:** The **odor** of a bakery draws more people than a perfect logo. And the **bang** of a closing shutter tells you when to stop.
+**A:** Good ideas **abound**, but most are untested. **Abound** means to exist in great numbers; to be plentiful. We say opportunities abound; ideas abound.
 
-**A:** What is your **thesis**?
+**B:** So **abound** is the word for that idea. I will remember it.
 
-**B:** Write it on a **sheet**: small test, fast feedback. If numbers **contradict** your story, change the story.
+**A:** Do not **hawk** too hard; let people look. **Hawk** means a bird of prey; to offer goods for sale, especially in public. We say hawk goods; hawk newspapers.
 
-**A:** And how do I know it will work?
+**B:** So **hawk** is the word for that idea. I will remember it.
 
-**B:** Watch a simple **barometer** — repeat buyers. One repeat sale **outweighs** a hundred likes.
+**A:** Real sales **outweigh** loud opinions. **Outweigh** means to be greater or more important than something else. We say the benefits outweigh the costs; outweigh the noise.
+
+**B:** So **outweigh** is the word for that idea. I will remember it.
+
+**A:** Follow the **odor** of the crowd. **Odor** means a smell, especially one that is strong or unpleasant. We say a strong odor; the odor of bread.
+
+**B:** So **odor** is the word for that idea. I will remember it.
+
+**A:** The **bang** of coins on the table was the best sound. **Bang** means a sudden loud noise, often from a hit or a fall. We say a bang on the door; with a bang.
+
+**B:** So **bang** is the word for that idea. I will remember it.
+
+**A:** My **thesis** is simple: test small. **Thesis** means a statement or theory put forward as a main idea; a long research essay. We say a clear thesis; the thesis of the book.
+
+**B:** So **thesis** is the word for that idea. I will remember it.
+
+**A:** Write the price on one **sheet**. **Sheet** means a thin, flat piece of paper or similar material. We say a sheet of paper; a sheet of notes.
+
+**B:** So **sheet** is the word for that idea. I will remember it.
+
+**A:** If data **contradict** you, change your mind. **Contradict** means to say the opposite of; to be inconsistent with. We say contradict the data; contradict oneself.
+
+**B:** So **contradict** is the word for that idea. I will remember it.
+
+**A:** Repeat buyers are the real **barometer**. **Barometer** means a device that measures air pressure; a sign of changing conditions. We say a barometer of demand; watch the barometer.
+
+**B:** So **barometer** is the word for that idea. I will remember it.
+
+**A:** Let us review them all. We use **dawn** for first light, **abound** for plenty, **hawk** for selling in public, **outweigh** for being more important, **odor** for smell, **bang** for a loud noise, **thesis** for a main idea, **sheet** for flat paper, **contradict** for saying the opposite, and **barometer** for a sign of change.
 
 ## Word check (US pronunciation)
 

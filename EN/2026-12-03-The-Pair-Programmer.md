@@ -1,14 +1,32 @@
 # The Pair Programmer
 
-> **In brief:** A development team learns to treat a large language model as a careful partner, not an oracle, while shipping a difficult release.
+> **In brief:** A teacher introduces ten words through a story about a team shipping software with a large language model — each word explained with its meaning and when to use it.
 
 <audio controls preload="metadata" controlsList="nodownload" src="./audio/2026-12-03-The-Pair-Programmer.mp3">Your browser does not support the audio element.</audio>
 
-Our team had no **hard and fast** rule for using the new large model, only a **threshold** we dared not cross: no generated code went live without a human reading it. The **fellowship** was small — two engineers, one tester, and a chat window that never slept.
+Today we will learn ten new words. We will not study them as a list. We will follow one story, and meet each word along the way. The story is about a development team shipping a difficult release with the help of a large language model.
 
-The release was **complex**. A single **molecule** of the problem — one badly named field — kept breaking the pipeline. We asked the model to **unify** the scattered logs into one timeline. Its first answer looked like a **trifle**, a guess about a timezone. Then the clue began to **radiate**: a timestamp led to a cache setting, the setting to a stale build, the build to the real bug.
+In this team there were no **hard and fast** rules about how to use the model. **Hard and fast** means fixed and strictly followed; allowing no variation. We say a hard and fast rule; there are no hard and fast rules here.
 
-The **climax** came at 2 a.m., when the fix passed every test. We did not treat its answer as **sacred** — it was evidence that still needed checking. By morning, the release was clean, and our rule had grown clearer: trust the model, but verify the line.
+The team worked with a quiet **fellowship**. **Fellowship** means a group of people joined by a shared interest or purpose. We say a sense of fellowship; fellowship among teammates.
+
+Their screens seemed to **radiate** light late at night. **Radiate** means to send out light, heat, or influence from a central point. We say radiate warmth; radiate confidence.
+
+The model helped **unify** their many small files under one interface. **Unify** means to bring separate parts together into one whole. We say unify the code; unify three services.
+
+Yet the release stayed **complex** underneath. **Complex** means made up of many connected parts; difficult to understand. We say a complex system; a complex task.
+
+Getting the product out was the **climax** of months of careful work. **Climax** means the most intense or important point of a story or event. We say the climax of the release; reach a climax.
+
+They stood at the **threshold** of a new way to work. **Threshold** means the point at which something begins or changes; the sill of a doorway. We say the threshold of a doorway; on the threshold of change.
+
+One tiny bug could be like a wrong **molecule** in the whole system. **Molecule** means the smallest unit of a substance that keeps its chemical properties. We say a molecule of water; a single molecule of data.
+
+No warning was a **trifle** to them. **Trifle** means something of little importance or value. We say a mere trifle; no trifle to ignore.
+
+They treated the trust of their users as **sacred**. **Sacred** means treated with deep respect because of a connection with something holy. We say a sacred promise; treat trust as sacred.
+
+Now you have met all ten words in one story. The team had no **hard and fast** rules, but their **fellowship** seemed to **radiate** warmth; they **unified** a **complex** system, reached the **climax** at the **threshold** of change, watched every **molecule** and every **trifle**, and kept their users’ trust **sacred**.
 
 ## Word check (US pronunciation)
 

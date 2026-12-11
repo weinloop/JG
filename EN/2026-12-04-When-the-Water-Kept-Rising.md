@@ -1,14 +1,32 @@
 # When the Water Kept Rising
 
-> **In brief:** During a flood rescue, a small team learns that steady, modest effort — not heroics — is how you keep moving through hardship.
+> **In brief:** A teacher introduces ten words through a flood-rescue story — each word explained with its meaning and when to use it.
 
 <audio controls preload="metadata" controlsList="nodownload" src="./audio/2026-12-04-When-the-Water-Kept-Rising.mp3">Your browser does not support the audio element.</audio>
 
-The rain was **harsh**, and the village road had become a river. Our **humble** leader, a shopkeeper with no uniform, asked us to **evacuate** the last houses before dark. I was not **versed** in rescue work, but I could **paddle** a borrowed boat, so I took the front seat.
+Today we will learn ten new words. We will not study them as a list. We will follow one story, and meet each word along the way. The story is about a small team moving villagers to safety while the water keeps rising.
 
-At the crossing, someone made an **uncalled-for** joke about our old maps. No one laughed. We stopped to **orientate** ourselves by the church roof. A woman on the bank called out that her **kin** were still upstairs, and her child needed an **antibiotic**.
+The rain was **harsh** and the wind did not stop. **Harsh** means severe or unkind; difficult to bear. We say harsh weather; a harsh winter.
 
-We had to **alter** the route without argument. The water pushed back, but each stroke of the paddle moved us a little closer. By midnight we had them all on dry ground. Nobody cheered. We simply turned the boat around and went again — because going on, however slowly, is its own kind of courage.
+The volunteers stayed **humble** about their own courage. **Humble** means modest and free from pride; willing to learn. We say a humble person; stay humble.
+
+They came to **evacuate** the village before the water rose. **Evacuate** means to leave a dangerous place, or to move people out of it. We say evacuate the village; evacuate a building.
+
+A few were well **versed** in first aid. **Versed** means experienced or knowledgeable about a subject. We say well versed in first aid; versed in the rules.
+
+No one had time for an **uncalled-for** remark. **Uncalled-for** means unnecessary and inappropriate; not justified. We say an uncalled-for remark; uncalled-for criticism.
+
+In the dark they had to **orientate themselves**. **Orientate oneself** means to work out where one is and which way to go. We say orientate oneself in the dark; orientate oneself quickly.
+
+They **paddle** the boat from street to street. **Paddle** means to move a boat through water using an oar, or to move by hand in water. We say paddle a boat; paddle across the river.
+
+They carried not only strangers but **kin** and neighbours. **Kin** means one's family or close relatives. We say close kin; his kin.
+
+One **antibiotic** in the kit mattered more than praise. **Antibiotic** means a medicine used to treat infections caused by bacteria. We say take an antibiotic; antibiotic cream.
+
+They would **alter** the route, but not the goal. **Alter** means to change something, often in a small way. We say alter the plan; alter a route.
+
+Now you have met all ten words in one story. The rain was **harsh**, but the team stayed **humble**; they came to **evacuate**, were well **versed**, skipped **uncalled-for** words, learned to **orientate themselves**, **paddle**, protect **kin**, save an **antibiotic**, and **alter** the route without losing the goal.
 
 ## Word check (US pronunciation)
 

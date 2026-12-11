@@ -1,28 +1,52 @@
 # At the Edge
 
-> **In brief:** Two engineers debate how to meet a near-singularity model: keep human checks, preserve tacit knowledge, and avoid convenient shortcuts.
+> **In brief:** In a teacher–student dialogue, ten words are explained one by one at the edge of a powerful AI model — each with its meaning and an example of use.
 
 <audio controls preload="metadata" controlsList="nodownload" src="./audio/2026-12-07-At-the-Edge.mp3">Your browser does not support the audio element.</audio>
 
-**A:** The **initial** benchmark says the model surpasses us. Should we let it ship?
+**A:** Let us learn ten new words through one story. I will explain each one, and you say it back in your own words.
 
-**B:** Not yet. We need to **concentrate** on the gaps. Its weakest answers hide the **tacit** knowledge our seniors carry.
+**A:** We still need **tacit** knowledge. **Tacit** means understood or implied without being stated openly. We say tacit knowledge; a tacit agreement.
 
-**A:** The boundary between assistant and colleague is getting **porous**.
+**B:** So **tacit** is the word for that idea. I will remember it.
 
-**B:** Exactly. When that happens, we **fall back on** the checklist, not on confidence.
+**A:** Let us **concentrate** on human checks. **Concentrate** means to focus attention or effort on one thing. We say concentrate on one task; concentrate effort.
 
-**A:** But a fully automated release is **expedient** — faster and cheaper.
+**B:** So **concentrate** is the word for that idea. I will remember it.
 
-**B:** Expedient is not the same as right. We can **neutralize** the risk with human review and a clean audit trail. Someone still has to **shovel** through the evidence.
+**A:** We **fall back on** people when the model is unsure. **Fall back on** means to use something as a backup when the usual method fails. We say fall back on experience; fall back on a checklist.
 
-**A:** And the **conspicuous** failures?
+**B:** So **fall back on** is the word for that idea. I will remember it.
 
-**B:** Publish them. If trouble starts to **come on** fast, we want people ready, not surprised.
+**A:** The line between model and human is **porous**. **Porous** means full of tiny holes; easily crossed or passed through. We say a porous surface; porous boundaries.
 
-**A:** Then we prepare.
+**B:** So **porous** is the word for that idea. I will remember it.
 
-**B:** That is how you greet a singularity — with eyes open.
+**A:** Human review can **neutralize** that risk. **Neutralize** means to make something ineffective or harmless. We say neutralize the risk; neutralize a threat.
+
+**B:** So **neutralize** is the word for that idea. I will remember it.
+
+**A:** The **initial** idea was to release today. **Initial** means happening at the beginning; first. We say the initial plan; an initial reaction.
+
+**B:** So **initial** is the word for that idea. I will remember it.
+
+**A:** We must **shovel** through the false positives. **Shovel** means to move material with a broad-bladed tool; to dig or clear in bulk. We say shovel data; shovel snow.
+
+**B:** So **shovel** is the word for that idea. I will remember it.
+
+**A:** Show the **conspicuous** failures in public. **Conspicuous** means clearly visible; attracting attention. We say a conspicuous error; conspicuous by its absence.
+
+**B:** So **conspicuous** is the word for that idea. I will remember it.
+
+**A:** The change has **come on** quickly. **Come on** means to advance or develop; to begin to happen. We say the change came on slowly; come on, let us go.
+
+**B:** So **come on** is the word for that idea. I will remember it.
+
+**A:** Do not choose the merely **expedient** path. **Expedient** means convenient and practical in a particular situation, though not necessarily ideal. We say an expedient shortcut; a policy of expedience.
+
+**B:** So **expedient** is the word for that idea. I will remember it.
+
+**A:** Let us review them all. We use **tacit** for unspoken knowledge, **concentrate** for focus, **fall back on** for a backup, **porous** for full of holes, **neutralize** for making harmless, **initial** for first, **shovel** for moving in bulk, **conspicuous** for clearly visible, **come on** for beginning to happen, and **expedient** for merely convenient.
 
 ## Word check (US pronunciation)
 
