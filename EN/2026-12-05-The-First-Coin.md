@@ -4,49 +4,51 @@
 
 <audio controls preload="metadata" controlsList="nodownload" src="./audio/2026-12-05-The-First-Coin.mp3">Your browser does not support the audio element.</audio>
 
-**A:** Let us learn ten new words through one story. I will explain each one, and you say it back in your own words.
+**A:** Let us learn ten new words through a first small sale. I will explain each one; you try it back.
 
-**A:** We set up before **dawn**. **Dawn** means the time of day when light first appears; the beginning of something. We say at dawn; the dawn of a new day.
+**A:** We set up before **dawn**. **Dawn** means the time light first appears; a beginning. We say at dawn; the dawn of a new day.
 
-**B:** So **dawn** is the word for that idea. I will remember it.
+**B:** Before the sun comes up — the very start. "The dawn of a new day" sounds hopeful.
 
-**A:** Good ideas **abound**, but most are untested. **Abound** means to exist in great numbers; to be plentiful. We say opportunities abound; ideas abound.
+**A:** Good ideas **abound**, but most are untested. **Abound** means to exist in great numbers, to be plentiful. We say opportunities abound; ideas abound.
 
-**B:** So **abound** is the word for that idea. I will remember it.
+**B:** So ideas are everywhere but few are tested. Can problems abound too?
 
-**A:** Do not **hawk** too hard; let people look. **Hawk** means a bird of prey; to offer goods for sale, especially in public. We say hawk goods; hawk newspapers.
+**A:** Do not **hawk** too hard; let people look. **Hawk** means a bird of prey, or to offer goods for sale in public. We say hawk goods; hawk newspapers.
 
-**B:** So **hawk** is the word for that idea. I will remember it.
+**B:** Hawk is both a bird and a way to sell? That is a strange pair.
 
 **A:** Real sales **outweigh** loud opinions. **Outweigh** means to be greater or more important than something else. We say the benefits outweigh the costs; outweigh the noise.
 
-**B:** So **outweigh** is the word for that idea. I will remember it.
+**B:** So facts count more than talk. It is like weighing them on a scale.
 
-**A:** Follow the **odor** of the crowd. **Odor** means a smell, especially one that is strong or unpleasant. We say a strong odor; the odor of bread.
+**A:** Follow the **odor** of fresh bread. **Odor** means a smell, often strong or unpleasant. We say a strong odor; the odor of bread.
 
-**B:** So **odor** is the word for that idea. I will remember it.
+**B:** Usually odor is a bad smell, but bread is good here. It just means "smell" then?
 
-**A:** The **bang** of coins on the table was the best sound. **Bang** means a sudden loud noise, often from a hit or a fall. We say a bang on the door; with a bang.
+**A:** The **bang** of coins on the table was the best sound. **Bang** means a sudden loud noise from a hit or fall. We say a bang on the door; with a bang.
 
-**B:** So **bang** is the word for that idea. I will remember it.
+**B:** Coins landing — that sound meant money coming in.
 
-**A:** My **thesis** is simple: test small. **Thesis** means a statement or theory put forward as a main idea; a long research essay. We say a clear thesis; the thesis of the book.
+**A:** My **thesis** is simple: test small. **Thesis** means a main idea or theory put forward; a long research essay. We say a clear thesis; the thesis of the book.
 
-**B:** So **thesis** is the word for that idea. I will remember it.
+**B:** The main point. So even a stall can have a thesis.
 
-**A:** Write the price on one **sheet**. **Sheet** means a thin, flat piece of paper or similar material. We say a sheet of paper; a sheet of notes.
+**A:** Write the price on one **sheet**. **Sheet** means a thin flat piece of paper. We say a sheet of paper; a sheet of notes.
 
-**B:** So **sheet** is the word for that idea. I will remember it.
+**B:** Just one sheet — no fancy menu. Simple.
 
-**A:** If data **contradict** you, change your mind. **Contradict** means to say the opposite of; to be inconsistent with. We say contradict the data; contradict oneself.
+**A:** If the data **contradict** you, change your mind. **Contradict** means to say the opposite of, to be inconsistent with. We say contradict the data; contradict oneself.
 
-**B:** So **contradict** is the word for that idea. I will remember it.
+**B:** Let me try: his actions contradict his words. Right?
 
 **A:** Repeat buyers are the real **barometer**. **Barometer** means a device that measures air pressure; a sign of changing conditions. We say a barometer of demand; watch the barometer.
 
-**B:** So **barometer** is the word for that idea. I will remember it.
+**B:** A sign that shows which way things are going. So coming back is the real proof.
 
-**A:** Let us review them all. We use **dawn** for first light, **abound** for plenty, **hawk** for selling in public, **outweigh** for being more important, **odor** for smell, **bang** for a loud noise, **thesis** for a main idea, **sheet** for flat paper, **contradict** for saying the opposite, and **barometer** for a sign of change.
+**A:** Let us review: **dawn** for first light, **abound** for plenty, **hawk** for selling in public, **outweigh** for being more important, **odor** for smell, **bang** for a loud noise, **thesis** for a main idea, **sheet** for flat paper, **contradict** for saying the opposite, and **barometer** for a sign of change.
+
+**B:** Ten words — and my first coin.
 
 ## Word check (US pronunciation)
 

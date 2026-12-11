@@ -4,49 +4,51 @@
 
 <audio controls preload="metadata" controlsList="nodownload" src="./audio/2026-12-04-One-More-Stroke.mp3">Your browser does not support the audio element.</audio>
 
-**A:** Let us learn ten new words through one story. I will explain each one, and you say it back in your own words.
+**A:** Let us learn ten new words through a flood rescue. I will explain each one; you respond in your own words.
 
-**A:** The rain is **harsh**, and we are still new at this. **Harsh** means severe or unkind; difficult to bear. We say harsh weather; harsh words.
+**A:** The rain is **harsh**, and we are new at this. **Harsh** means severe or unkind, hard to bear. We say harsh weather; harsh words.
 
-**B:** So **harsh** is the word for that idea. I will remember it.
+**B:** Harsh weather is rough weather. Can a person's tone be harsh too?
 
-**A:** Stay **humble** and keep learning. **Humble** means modest and free from pride; willing to learn. We say a humble person; stay humble.
+**A:** Stay **humble** and keep learning. **Humble** means modest, free from pride, willing to learn. We say a humble person; stay humble.
 
-**B:** So **humble** is the word for that idea. I will remember it.
+**B:** That is the opposite of boastful. I need that on my first day of anything.
 
-**A:** We must **evacuate** the families on the low road. **Evacuate** means to leave a dangerous place, or to move people out of it. We say evacuate the village; evacuate a building.
+**A:** We must **evacuate** the families on the low road. **Evacuate** means to leave a dangerous place, or move people out of it. We say evacuate the village; evacuate a building.
 
-**B:** So **evacuate** is the word for that idea. I will remember it.
+**B:** So you evacuate people, but people also evacuate a place. Both work?
 
 **A:** I am not **versed** in this kind of rescue. **Versed** means experienced or knowledgeable about a subject. We say well versed in first aid; versed in the rules.
 
-**B:** So **versed** is the word for that idea. I will remember it.
+**B:** Well versed in something — like being skilled at it. Are you versed in anything yet?
 
-**A:** That joke was **uncalled-for** just now. **Uncalled-for** means unnecessary and inappropriate; not justified. We say an uncalled-for remark; uncalled-for delay.
+**A:** That joke was **uncalled-for** just now. **Uncalled-for** means unnecessary and inappropriate. We say an uncalled-for remark; uncalled-for delay.
 
-**B:** So **uncalled-for** is the word for that idea. I will remember it.
+**B:** Not called for — so it was not needed and it hurt the mood.
 
-**A:** We need to **orientate ourselves** before we move. **Orientate oneself** means to work out where one is and which way to go. We say orientate oneself in the dark; orientate oneself quickly.
+**A:** We need to **orientate ourselves** before we move. **Orientate oneself** means to work out where you are and which way to go. We say orientate oneself in the dark; orientate oneself quickly.
 
-**B:** So **orientate oneself** is the word for that idea. I will remember it.
+**B:** In the dark or in a new city — you are finding your bearings.
 
-**A:** One more **paddle**, then another. **Paddle** means to move a boat through water using an oar, or to move by hand in water. We say paddle a boat; paddle across the river.
+**A:** One more **paddle**, then another. **Paddle** means to move a boat with an oar, or move by hand in water. We say paddle a boat; paddle across the river.
 
-**B:** So **paddle** is the word for that idea. I will remember it.
+**B:** One more stroke, then another — that is how you cross.
 
 **A:** Every **kin** and neighbour is counting on us. **Kin** means one's family or close relatives. We say close kin; his kin.
 
-**B:** So **kin** is the word for that idea. I will remember it.
+**B:** Kin is family. Does it sound formal, like legal language?
 
-**A:** Save the **antibiotic** for the worst wound. **Antibiotic** means a medicine used to treat infections caused by bacteria. We say take an antibiotic; antibiotic cream.
+**A:** Save the **antibiotic** for the worst wound. **Antibiotic** means medicine that treats infections caused by bacteria. We say take an antibiotic; antibiotic cream.
 
-**B:** So **antibiotic** is the word for that idea. I will remember it.
+**B:** So it fights bacteria, not viruses. Good — I always mix those up.
 
-**A:** We can **alter** the route but not the plan. **Alter** means to change something, often in a small way. We say alter the plan; alter a route.
+**A:** We can **alter** the route but not the plan. **Alter** means to change something, often slightly. We say alter the plan; alter a route.
 
-**B:** So **alter** is the word for that idea. I will remember it.
+**B:** Change the way, keep the goal. That is the whole lesson, is it not?
 
-**A:** Let us review them all. We use **harsh** for severe weather, **humble** for modesty, **evacuate** for leaving danger, **versed** for being experienced, **uncalled-for** for needless remarks, **orientate oneself** for finding direction, **paddle** for moving a boat, **kin** for family, **antibiotic** for infection medicine, and **alter** for a small change.
+**A:** Let us review: **harsh** for severe weather, **humble** for modesty, **evacuate** for leaving danger, **versed** for being experienced, **uncalled-for** for needless remarks, **orientate oneself** for finding direction, **paddle** for moving a boat, **kin** for family, **antibiotic** for infection medicine, and **alter** for a small change.
+
+**B:** One more stroke, then another. I will remember that.
 
 ## Word check (US pronunciation)
 
