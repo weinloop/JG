@@ -1,7 +1,9 @@
 # EN
 
-A small collection of English essays built around selected vocabulary.
+A small collection of English essays built around selected vocabulary. Words are introduced through a themed, connected story.
 
+- [2026-12-11 · The Village Kitchen](/EN/2026-12-11-The-Village-Kitchen) — a story about a rural village that opens a shared kitchen after a storm.
+- [2026-12-11 · A Bowl Together](/EN/2026-12-11-A-Bowl-Together) — a dialogue about the vote, the cooking, and healing one bowl at a time.
 - [2026-12-10 · The Trail to Parliament](/EN/2026-12-10-The-Trail-to-Parliament) — a story in very simple sentences about an amateur reporter and an old trail.
 - [2026-12-10 · One Page for Parliament](/EN/2026-12-10-One-Page-for-Parliament) — a dialogue in very simple sentences about finding a small true story.
 - [2026-12-09 · The Long Way Home](/EN/2026-12-09-The-Long-Way-Home) — a story about a rain-wrecked detour turning into an unexpected odyssey.
