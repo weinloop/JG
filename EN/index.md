@@ -2,6 +2,8 @@
 
 A small collection of English lessons built around selected vocabulary. Each piece introduces ten new words — meaning and real-life usage — strung together in one themed, connected teaching story.
 
+- [2026-12-12 · The Recovery Garden](/EN/2026-12-12-The-Recovery-Garden) — a teacher-style lesson introducing ten words through a recovery garden built after a flood.
+- [2026-12-12 · Ten Words in the Garden](/EN/2026-12-12-Ten-Words-in-the-Garden) — a teacher–student dialogue explaining ten new words in the same garden.
 - [2026-12-11 · The Village Kitchen](/EN/2026-12-11-The-Village-Kitchen) — a teacher-style lesson introducing ten words through a village rebuilding after a storm.
 - [2026-12-11 · A Bowl Together](/EN/2026-12-11-A-Bowl-Together) — a teacher–student dialogue explaining ten words, one by one, in the same story.
 - [2026-12-10 · The Trail to Parliament](/EN/2026-12-10-The-Trail-to-Parliament) — a lesson on ten words through an amateur reporter and an old trail.

@@ -22,3 +22,5 @@ MP3 files for the essays in `hub/EN`. All files are mono, 24 kHz, 48 kbps, so th
 | `2026-12-10-One-Page-for-Parliament.mp3` | dialogue | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
 | `2026-12-11-The-Village-Kitchen.mp3` | lesson (story) | male (en-US-AndrewNeural) |
 | `2026-12-11-A-Bowl-Together.mp3` | lesson (dialogue) | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
+| `2026-12-12-The-Recovery-Garden.mp3` | lesson (story) | male (en-US-AndrewNeural) |
+| `2026-12-12-Ten-Words-in-the-Garden.mp3` | lesson (dialogue) | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
