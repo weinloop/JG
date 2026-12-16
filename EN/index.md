@@ -2,6 +2,8 @@
 
 A small collection of English lessons built around selected vocabulary. Each piece introduces ten new words — meaning and real-life usage — strung together in one themed, connected teaching story.
 
+- [2026-12-16 · A New Pace](/EN/2026-12-16-A-New-Pace) — a teacher-style lesson introducing ten words through a man rebuilding his life after a setback.
+- [2026-12-16 · Starting Again](/EN/2026-12-16-Starting-Again) — a teacher–student dialogue explaining the same ten words through that story of starting again.
 - [2026-12-15 · The Strange Note](/EN/2026-12-15-The-Strange-Note) — a teacher-style lesson introducing ten words through a puzzling note left at a café.
 - [2026-12-15 · A Note at the Café](/EN/2026-12-15-A-Note-at-the-Cafe) — a teacher–student dialogue explaining the same ten words while reading the note.
 - [2026-12-14 · The Swamp Restorer](/EN/2026-12-14-The-Swamp-Restorer) — a teacher-style lesson introducing ten words through a magistrate restoring a wetland and refusing a bribe.
