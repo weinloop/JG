@@ -28,6 +28,8 @@ MP3 files for the essays in `hub/EN`. All files are mono, 24 kHz, 48 kbps, so th
 | `2026-12-13-A-Farewell-at-the-Plantation.mp3` | lesson (dialogue) | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
 | `2026-12-14-The-Swamp-Restorer.mp3` | lesson (story) | male (en-US-AndrewNeural) |
 | `2026-12-14-A-Swamp-Restored.mp3` | lesson (dialogue) | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
+| `2026-12-18-The-Relay-Team.mp3` | lesson (story) | male (en-US-AndrewNeural) |
+| `2026-12-18-Back-on-the-Team.mp3` | lesson (dialogue) | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
 | `2026-12-17-A-Haven-on-the-Corner.mp3` | lesson (story) | male (en-US-AndrewNeural) |
 | `2026-12-17-A-Welcoming-Place.mp3` | lesson (dialogue) | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
 | `2026-12-16-A-New-Pace.mp3` | lesson (story) | male (en-US-AndrewNeural) |
