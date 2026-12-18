@@ -4,6 +4,8 @@ A small collection of English lessons built around selected vocabulary. Each pie
 
 > **Test yourself:** <a href="https://weinloop.github.io/JG/EN/quiz.html" target="_blank" rel="noopener">Vocabulary Quiz — all 160 words learned so far</a> — a shuffled multiple-choice test with example sentences, hidden answers, and study notes.
 
+> **Earlier words:** <a href="https://weinloop.github.io/JG/EN/history-quiz.html" target="_blank" rel="noopener">Earlier Vocabulary — 289 words before the daily lessons</a> — 26 dated groups (2026-10-29 to 2026-12-02), each word tested the same way with examples, hidden answers, and study notes.
+
 - [2026-12-18 · The Relay Team](/EN/2026-12-18-The-Relay-Team) — a teacher-style lesson introducing ten words through a relay team that turns conflict into a strong finish.
 - [2026-12-18 · Back on the Team](/EN/2026-12-18-Back-on-the-Team) — a teacher–student dialogue explaining the same ten words through that story of mending a rift.
 - [2026-12-17 · A Haven on the Corner](/EN/2026-12-17-A-Haven-on-the-Corner) — a teacher-style lesson introducing ten words through a shabby shop turned into a welcoming place.
