@@ -15,6 +15,9 @@ hero:
       text: 案例
       link: /案例/
     - theme: brand
+      text: 案例卡片
+      link: /案例/案例卡片/
+    - theme: brand
       text: 论文
       link: /论文/
     - theme: brand
@@ -37,6 +40,10 @@ features:
     title: 案例
     details: 案例分析素材与答题框架，按专题归类。
     link: /案例/
+  - icon: 🃏
+    title: 案例卡片
+    details: 按知识点真题式设问，折叠参考答案；组末迷你套题。覆盖质量属性、Redis、AI 与延展。
+    link: /案例/案例卡片/
   - icon: ✍️
     title: 论文
     details: 论文模板、核心场景素材与成稿沉淀。
