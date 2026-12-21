@@ -28,6 +28,12 @@ MP3 files for the essays in `hub/EN`. All files are mono, 24 kHz, 48 kbps, so th
 | `2026-12-13-A-Farewell-at-the-Plantation.mp3` | lesson (dialogue) | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
 | `2026-12-14-The-Swamp-Restorer.mp3` | lesson (story) | male (en-US-AndrewNeural) |
 | `2026-12-14-A-Swamp-Restored.mp3` | lesson (dialogue) | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
+| `2026-12-21-The-Junior-and-the-Bookkeeper.mp3` | lesson (story) | male (en-US-AndrewNeural) |
+| `2026-12-21-A-Memorable-First-Day.mp3` | lesson (dialogue) | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
+| `2026-12-20-The-Council-Meeting.mp3` | lesson (story) | male (en-US-AndrewNeural) |
+| `2026-12-20-A-Plan-for-the-River.mp3` | lesson (dialogue) | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
+| `2026-12-19-The-Jungle-Junction.mp3` | lesson (story) | male (en-US-AndrewNeural) |
+| `2026-12-19-A-Helpful-Stranger.mp3` | lesson (dialogue) | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
 | `2026-12-18-The-Relay-Team.mp3` | lesson (story) | male (en-US-AndrewNeural) |
 | `2026-12-18-Back-on-the-Team.mp3` | lesson (dialogue) | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
 | `2026-12-17-A-Haven-on-the-Corner.mp3` | lesson (story) | male (en-US-AndrewNeural) |
