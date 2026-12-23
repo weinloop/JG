@@ -2,10 +2,12 @@
 
 A small collection of English lessons built around selected vocabulary. Each piece introduces ten new words — meaning and real-life usage — strung together in one themed, connected teaching story.
 
-> **Test yourself:** <a href="https://weinloop.github.io/JG/EN/quiz.html" target="_blank" rel="noopener">Vocabulary Quiz — all 200 words learned so far</a> — a shuffled multiple-choice test with example sentences, hidden answers, and study notes.
+> **Test yourself:** <a href="https://weinloop.github.io/JG/EN/quiz.html" target="_blank" rel="noopener">Vocabulary Quiz — all 210 words learned so far</a> — a shuffled multiple-choice test with example sentences, hidden answers, and study notes.
 
 > **Earlier words:** <a href="https://weinloop.github.io/JG/EN/history-quiz.html" target="_blank" rel="noopener">Earlier Vocabulary — 289 words before the daily lessons</a> — 26 dated groups (2026-10-29 to 2026-12-02), each word tested the same way with examples, hidden answers, and study notes.
 
+- [2026-12-23 · The Storm at the Station](/EN/2026-12-23-The-Storm-at-the-Station) — a teacher-style lesson introducing ten words through a young clerk's stormy night at a station.
+- [2026-12-23 · Staying Calm in the Storm](/EN/2026-12-23-Staying-Calm-in-the-Storm) — a teacher–student dialogue explaining the same ten words through that night of turmoil.
 - [2026-12-22 · The Well on the Tract](/EN/2026-12-22-The-Well-on-the-Tract) — a teacher-style lesson introducing ten words through a village that digs for water after a corrupt plan fails.
 - [2026-12-22 · Patience at the Well](/EN/2026-12-22-Patience-at-the-Well) — a teacher–student dialogue explaining the same ten words through that patient search for water.
 - [2026-12-21 · The Junior and the Bookkeeper](/EN/2026-12-21-The-Junior-and-the-Bookkeeper) — a teacher-style lesson introducing ten words through a memorable first day at an ecology agency.
