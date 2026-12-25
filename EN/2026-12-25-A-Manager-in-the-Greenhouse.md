@@ -4,47 +4,33 @@
 
 <audio controls preload="metadata" controlsList="nodownload" src="./audio/2026-12-25-A-Manager-in-the-Greenhouse.mp3">Your browser does not support the audio element.</audio>
 
-**A:** Alex was an IT technical manager on a **dreary** Monday morning. **Dreary** means dull, grey, and a little depressing. We say a dreary day; a dreary office; a dreary meeting.
+**A:** Alex was an IT technical manager on a **dreary** Monday. **Dreary** means dull and grey: a dreary day.
 
-**B:** I can't handle a grey morning when the tickets are already piling up. Did the trouble come from the university?
+**B:** I can't handle grey mornings with tickets piling up. What broke?
 
-**A:** Yes. The **faculty** of agriculture needed an urgent fix. **Faculty** can mean a department of teachers in a university, or all the teachers of a school. We say the faculty of agriculture; a faculty member; faculty staff.
+**A:** A platform for the **faculty** of agriculture. **Faculty** means a university department, or all its teachers. It tracked **pesticide** use — a **pesticide** kills crop pests; we say pesticide records.
 
-**B:** I'd like to make a note of that — faculty is a group of people, not one person. What system were they running?
+**B:** I'd like to make a note of that. I'm not much of a farming expert, but chemical records must be exact. Why the rush?
 
-**A:** A platform that tracked **pesticide** use in the greenhouses. A **pesticide** is a chemical used to kill insects or weeds that damage crops. We say a pesticide spray; pesticide records; pesticide residue.
+**A:** A **mandatory** audit was due Friday. **Mandatory** means required by rule, with no choice: a mandatory upgrade.
 
-**B:** I'm not much of a farming expert, but I know a chemical record has to be exact. Why was the fix urgent?
+**B:** I've had enough of last-minute deadlines. How did Alex cope?
 
-**A:** A **mandatory** audit was coming on Friday. **Mandatory** means required by rule or law, with no choice. We say a mandatory upgrade; mandatory training; it is mandatory to report.
+**A:** He **brooded** over it all weekend. **Brood** means to worry for hours; a brood is also a group of young birds. The old server had died — "the **corpse** of the old system," a dead body or, in IT, a dead machine.
 
-**B:** So there was no way to postpone it. I've had enough of last-minute deadlines myself. How did Alex react?
+**B:** I never thought "brood" could describe a manager at a laptop. I'm kind of surprised by "corpse" too, but it fits. Where was the backup?
 
-**A:** He **brooded** over the problem all weekend. **Brood** means to think about something worried or upset for a long time; a **brood** is also a group of young birds. We say brood over a mistake; brood for hours; a brood of chicks.
+**A:** In a small **shelter** at the greenhouse — a place that gives cover; we say take shelter. They sheltered the backup there, then Alex opened a command-line **shell** to read the logs. A **shell** runs typed commands, or means a hard outer covering, like an eggshell.
 
-**B:** I never thought "brood" could describe a manager staring at a laptop. Did he find the cause?
+**B:** I've always wanted to learn the shell properly. I'd appreciate it if you gave me one simple command. I've been meaning to ask too — can "shelter" be a verb?
 
-**A:** The old reporting server had died. "It was the **corpse** of the old system," he said. A **corpse** is a dead body; in an IT story, it can describe a dead machine or system. We say the corpse of a legacy system.
+**A:** Yes, "shelter the backup from rain." I'll consider a command lesson next time. I've been telling teams that clean logs are evidence. Alex's team **delivered** the platform on time — **deliver** means to hand over what you promised: deliver a project.
 
-**B:** I'm kind of surprised by that image, but it fits a server that will never boot again. Where did they put the backup?
+**B:** I'd rather hear "deliver a project" on a Monday. And "get somewhere" means make progress?
 
-**A:** In a small **shelter** at the greenhouse site. A **shelter** is a place that gives cover, or protection from something bad. We say a rain shelter; take shelter; shelter the equipment from the storm.
+**A:** Right: "At last we got somewhere" when the audit passed. **Get somewhere** means to make real progress.
 
-**B:** I've been meaning to ask — can "shelter" be a verb too?
-
-**A:** Yes: they **sheltered** the backup unit from the rain. Then Alex opened a command-line **shell** to read the logs. A **shell** is a program that lets you type commands to a computer; it also means the hard outer covering of something. We say a command shell; open a shell; the shell of an egg.
-
-**B:** I've always wanted to learn the shell properly. I'd appreciate it if you gave me one simple command to start with.
-
-**A:** I'll consider that for our next lesson. I've been telling teams for years that clean logs are evidence, not clutter. For now, the data was safe. Alex and his team **delivered** the fixed platform on time. **Deliver** means to bring something to someone, or to produce what you promised. We say deliver a project; deliver a release; deliver bad news.
-
-**B:** I'd rather hear "deliver a project" than "deliver bad news" on a Monday. And the phrase for making progress — **get somewhere**?
-
-**A:** Right. **Get somewhere** means to make real progress. We say finally get somewhere; we didn't get anywhere. "At last we got somewhere," Alex said when the audit passed.
-
-**B:** Let me review the ten: **dreary**, **faculty**, **pesticide**, **mandatory**, **brood**, **corpse**, **shelter**, **shell**, **deliver**, and **get somewhere**.
-
-**A:** Ten words — and you used "shelter" as both a noun and a verb, and asked for a real command instead of just memorizing the definition. That is how they stay with you.
+**B:** Let me review: **dreary**, **faculty**, **pesticide**, **mandatory**, **brood**, **corpse**, **shelter**, **shell**, **deliver**, and **get somewhere**.
 
 ## Word check (US pronunciation)
 
