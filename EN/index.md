@@ -2,10 +2,12 @@
 
 A small collection of English lessons built around selected vocabulary. Each piece introduces ten new words — meaning and real-life usage — strung together in one themed, connected teaching story.
 
-> **Test yourself:** <a href="https://weinloop.github.io/JG/EN/quiz.html" target="_blank" rel="noopener">Vocabulary Quiz — all 220 words learned so far</a> — a shuffled multiple-choice test with example sentences, hidden answers, and study notes.
+> **Test yourself:** <a href="https://weinloop.github.io/JG/EN/quiz.html" target="_blank" rel="noopener">Vocabulary Quiz — all 230 words learned so far</a> — a shuffled multiple-choice test with example sentences, hidden answers, and study notes.
 
 > **Earlier words:** <a href="https://weinloop.github.io/JG/EN/history-quiz.html" target="_blank" rel="noopener">Earlier Vocabulary — 289 words before the daily lessons</a> — 26 dated groups (2026-10-29 to 2026-12-02), each word tested the same way with examples, hidden answers, and study notes.
 
+- [2026-12-25 · A Mandatory Upgrade for the Faculty](/EN/2026-12-25-A-Mandatory-Upgrade) — a teacher-style lesson introducing ten words through an IT manager's urgent audit upgrade for a university farm.
+- [2026-12-25 · A Manager in the Greenhouse](/EN/2026-12-25-A-Manager-in-the-Greenhouse) — a teacher–student dialogue explaining the same ten words through that IT delivery story.
 - [2026-12-24 · The Ridge Excursion](/EN/2026-12-24-The-Ridge-Excursion) — a teacher-style lesson introducing ten words through a volunteer corps delayed by a mountain storm.
 - [2026-12-24 · Up on the Ridge](/EN/2026-12-24-Up-on-the-Ridge) — a teacher–student dialogue explaining the same ten words through that winter excursion.
 - [2026-12-23 · The Storm at the Station](/EN/2026-12-23-The-Storm-at-the-Station) — a teacher-style lesson introducing ten words through a young clerk's stormy night at a station.
