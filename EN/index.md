@@ -2,10 +2,16 @@
 
 A small collection of English lessons built around selected vocabulary. Each piece introduces ten new words — meaning and real-life usage — strung together in one themed, connected teaching story.
 
-> **Test yourself:** <a href="https://weinloop.github.io/JG/EN/quiz.html" target="_blank" rel="noopener">Vocabulary Quiz — all 230 words learned so far</a> — a shuffled multiple-choice test with example sentences, hidden answers, and study notes.
+> **Test yourself:** <a href="https://weinloop.github.io/JG/EN/quiz.html" target="_blank" rel="noopener">Vocabulary Quiz — all 260 words learned so far</a> — a shuffled multiple-choice test with example sentences, hidden answers, and study notes.
 
 > **Earlier words:** <a href="https://weinloop.github.io/JG/EN/history-quiz.html" target="_blank" rel="noopener">Earlier Vocabulary — 289 words before the daily lessons</a> — 26 dated groups (2026-10-29 to 2026-12-02), each word tested the same way with examples, hidden answers, and study notes.
 
+- [2026-12-28 · The Warehouse Doctrine](/EN/2026-12-28-The-Warehouse-Doctrine) — a teacher-style lesson introducing ten words through an IT manager's warehouse data migration for a refugee relief supplier.
+- [2026-12-28 · A Calm Plan for the Warehouse](/EN/2026-12-28-A-Calm-Plan-for-the-Warehouse) — a teacher–student dialogue explaining the same ten words through that careful migration plan.
+- [2026-12-27 · A Chaste New Web](/EN/2026-12-27-A-Chaste-New-Web) — a teacher-style lesson introducing ten words through an IT manager's revival of a Christian charity's website and food lab.
+- [2026-12-27 · Reviving the Charity's Web](/EN/2026-12-27-Reviving-the-Charity-Web) — a teacher–student dialogue explaining the same ten words through that charity project.
+- [2026-12-26 · A Forecast for the Observatory](/EN/2026-12-26-A-Forecast-for-the-Observatory) — a teacher-style lesson introducing ten words through an IT manager's nightly data feed for an astronomy institute.
+- [2026-12-26 · A Quiet Night at the Observatory](/EN/2026-12-26-A-Quiet-Night-at-the-Observatory) — a teacher–student dialogue explaining the same ten words through that observatory night shift.
 - [2026-12-25 · A Mandatory Upgrade for the Faculty](/EN/2026-12-25-A-Mandatory-Upgrade) — a teacher-style lesson introducing ten words through an IT manager's urgent audit upgrade for a university farm.
 - [2026-12-25 · A Manager in the Greenhouse](/EN/2026-12-25-A-Manager-in-the-Greenhouse) — a teacher–student dialogue explaining the same ten words through that IT delivery story.
 - [2026-12-24 · The Ridge Excursion](/EN/2026-12-24-The-Ridge-Excursion) — a teacher-style lesson introducing ten words through a volunteer corps delayed by a mountain storm.
