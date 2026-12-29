@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 
 const configDir = path.dirname(fileURLToPath(import.meta.url))
 const projectRoot = path.resolve(configDir, '..')
-const sections = ['综合', '案例', '论文', 'EN']
+const sections = ['练习', '综合', '案例', '论文', 'EN']
 
 function stripMd(name) {
   return name.replace(/\.md$/, '')
@@ -47,6 +47,13 @@ function collectMarkdown(dir, urlPrefix) {
 function sectionSidebar(section) {
   const items = collectMarkdown(path.join(projectRoot, section), `/${section}/`)
   if (section === 'EN') items.reverse()
+  if (section === '练习') {
+    const days = items.filter((item) => /^D\d+/.test(item.text || ''))
+    const review = items.filter((item) => item.text === '错题复习')
+    const rest = items.filter((item) => !/^D\d+/.test(item.text || '') && item.text !== '错题复习')
+    days.sort((a, b) => a.text.localeCompare(b.text, 'en'))
+    return [...days, ...review, ...rest]
+  }
   return items
 }
 
@@ -54,7 +61,7 @@ export default defineConfig({
   lang: 'zh-CN',
   title: 'JG Hub',
   base: process.env.VITEPRESS_BASE || '/',
-  description: '综合 · 案例 · 论文 · EN 知识库',
+  description: '练习 · 综合 · 案例 · 论文 · EN 知识库',
   lastUpdated: true,
   themeConfig: {
     search: { provider: 'local' },

@@ -6,6 +6,9 @@ hero:
   text: 知识库
   actions:
     - theme: brand
+      text: 练习
+      link: /练习/
+    - theme: brand
       text: 综合精讲
       link: /综合/精讲/
     - theme: brand
@@ -28,6 +31,10 @@ hero:
       link: /EN/
 
 features:
+  - icon: 🗓️
+    title: 练习
+    details: 综合知识每日 30 题。按章一遍、错题计算、套卷拆练与弱项轮转，从 2026-12-30 起执行。
+    link: /练习/
   - icon: 🧠
     title: 综合精讲
     details: 系统架构设计师综合知识知识点精讲，按章节查阅；当前已收录第01～16章（全 16 章）。

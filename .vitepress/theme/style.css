@@ -1,3 +1,37 @@
+.practice-today {
+  margin: 1rem 0 1.5rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  background: var(--vp-c-bg-soft);
+}
+
+.practice-today-label {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 650;
+}
+
+.practice-today-detail {
+  margin: 0.35rem 0 0.8rem;
+  color: var(--vp-c-text-2);
+}
+
+.vp-doc a.practice-today-link {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  border-radius: 6px;
+  background: var(--vp-c-brand-1);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.vp-doc a.practice-today-link:hover {
+  color: #fff;
+  opacity: 0.92;
+}
+
 .practice-check {
   display: flex;
   flex-wrap: wrap;
@@ -165,4 +199,113 @@
   position: sticky;
   bottom: 0.75rem;
   z-index: 5;
+}
+
+.practice-today-review {
+  display: inline-block;
+  margin-left: 0.75rem;
+  font-weight: 600;
+}
+
+.wrong-due-banner {
+  margin: 0.8rem 0 1rem;
+  padding: 0.65rem 0.8rem;
+  border-radius: 8px;
+  background: var(--vp-c-bg-soft);
+}
+
+.wrong-mark {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.6rem;
+  margin: 0.4rem 0 1.1rem;
+}
+
+.wrong-mark__choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.wrong-mark__choice,
+.wrong-mark__btn,
+.wrong-review__item {
+  appearance: none;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 6px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  padding: 0.28rem 0.7rem;
+  cursor: pointer;
+}
+
+.wrong-mark__choice.is-on,
+.wrong-review__item.is-on {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+}
+
+.wrong-mark__btn.danger {
+  border-color: var(--vp-c-danger-1, #b42318);
+  color: var(--vp-c-danger-1, #b42318);
+}
+
+.wrong-mark__status {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--vp-c-text-2);
+}
+
+.wrong-mark__status[data-kind='ok'] {
+  color: var(--vp-c-green-1, #18794e);
+}
+
+.wrong-mark__status[data-kind='wrong'] {
+  color: var(--vp-c-danger-1, #b42318);
+}
+
+.wrong-review__summary,
+.wrong-review__empty,
+.wrong-review__meta {
+  color: var(--vp-c-text-2);
+}
+
+.wrong-review__layout {
+  display: grid;
+  grid-template-columns: minmax(12rem, 16rem) 1fr;
+  gap: 1rem;
+}
+
+.wrong-review__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wrong-review__item {
+  width: 100%;
+  text-align: left;
+  margin-bottom: 0.4rem;
+}
+
+.wrong-review__item span {
+  display: block;
+  color: var(--vp-c-text-2);
+  font-size: 0.82rem;
+}
+
+.wrong-review__stem {
+  white-space: pre-wrap;
+  font-family: inherit;
+  background: var(--vp-c-bg-soft);
+  padding: 0.8rem;
+  border-radius: 8px;
+}
+
+@media (max-width: 720px) {
+  .wrong-review__layout {
+    grid-template-columns: 1fr;
+  }
 }
