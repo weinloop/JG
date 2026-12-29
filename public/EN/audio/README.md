@@ -56,3 +56,5 @@ MP3 files for the essays in `hub/EN`. All files are mono, 24 kHz, 48 kbps, so th
 | `2026-12-27-Reviving-the-Charity-Web.mp3` | lesson (dialogue) | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
 | `2026-12-28-The-Warehouse-Doctrine.mp3` | lesson (story) | male (en-US-AndrewNeural) |
 | `2026-12-28-A-Calm-Plan-for-the-Warehouse.mp3` | lesson (dialogue) | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |
+| `2026-12-29-The-Cardinal-Rule.mp3` | lesson (story) | male (en-US-AndrewNeural) |
+| `2026-12-29-On-Good-Terms-with-the-Team.mp3` | lesson (dialogue) | male A (en-US-AndrewNeural), female B (en-US-EmmaNeural) |

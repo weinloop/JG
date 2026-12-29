@@ -2,10 +2,12 @@
 
 A small collection of English lessons built around selected vocabulary. Each piece introduces ten new words — meaning and real-life usage — strung together in one themed, connected teaching story.
 
-> **Test yourself:** <a href="https://weinloop.github.io/JG/EN/quiz.html" target="_blank" rel="noopener">Vocabulary Quiz — all 260 words learned so far</a> — a shuffled multiple-choice test with example sentences, hidden answers, and study notes.
+> **Test yourself:** <a href="https://weinloop.github.io/JG/EN/quiz.html" target="_blank" rel="noopener">Vocabulary Quiz — all 270 words learned so far</a> — a shuffled multiple-choice test with example sentences, hidden answers, and study notes.
 
 > **Earlier words:** <a href="https://weinloop.github.io/JG/EN/history-quiz.html" target="_blank" rel="noopener">Earlier Vocabulary — 289 words before the daily lessons</a> — 26 dated groups (2026-10-29 to 2026-12-02), each word tested the same way with examples, hidden answers, and study notes.
 
+- [2026-12-29 · The Cardinal Rule](/EN/2026-12-29-The-Cardinal-Rule) — a teacher-style lesson introducing ten words through an IT manager's upgrade of a multi-faith charity's donation platform.
+- [2026-12-29 · On Good Terms with the Team](/EN/2026-12-29-On-Good-Terms-with-the-Team) — a teacher–student dialogue explaining the same ten words through that charity delivery story.
 - [2026-12-28 · The Warehouse Doctrine](/EN/2026-12-28-The-Warehouse-Doctrine) — a teacher-style lesson introducing ten words through an IT manager's warehouse data migration for a refugee relief supplier.
 - [2026-12-28 · A Calm Plan for the Warehouse](/EN/2026-12-28-A-Calm-Plan-for-the-Warehouse) — a teacher–student dialogue explaining the same ten words through that careful migration plan.
 - [2026-12-27 · A Chaste New Web](/EN/2026-12-27-A-Chaste-New-Web) — a teacher-style lesson introducing ten words through an IT manager's revival of a Christian charity's website and food lab.
