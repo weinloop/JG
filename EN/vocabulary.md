@@ -1,559 +1,559 @@
-denomination
-cardinal
-recruit
-aspire
-ideal
-be on good terms with sb.
-bargain
-bulk
-come upon
-bring about
-staff
-refugee
-warehouse
-perfume
-economic
-doctrine
-substitute
-outright
-withdraw
-quiver
-revive
-web
-Christian
-microbe
-chaste
-complement
-discord
-devour
-series
-pervade
-astronomy
-forecast
-proxy
-appliance
-opaque
-disdain
-misdeed
-set on sb.
-synchronize
-opportunity
-mandatory
-pesticide
-dreary
-brood
-corpse
-faculty
-shelter
-get somewhere
-deliver
-shell
-tinge
-bet
-excursion
-precious
-zeal
-specialize
-corps
-set sth. back
-ridge
-assault
-fling
-bolt
-degenerate
-mackintosh
-differentiate
-stroke
-collide
-naive
-swallow
-turmoil
-hysterical
-consumption
-come to nothing
-say to oneself
-corrupt
-tract
-persist
-famine
-shift
-cane
-junior
-agency
-toddler
-explode
-conjunction
-ecology
-crash
-look round
-ponderous
-bookkeeper
-council
-slim
-divert
-variable
-request
-assign
-constituent
-realm
-illuminate
-peril
-puncture
-spin
-elderly
-potent
-junction
-jungle
-provided
-imminent
-doubtful
-stand by sb.
-console
-rise to the occasion
-skip
-grid
-bandage
-associate
-antagonism
-perspire
-make up for
-make up with sb.
-segregate
-dingy
-distill
-quaint
-bless
-conscious
-offend
-lax
-haven
-give sth. off
-elated
-cafe
-take stock of
-routine
-pace
-curve
-contempt
-shanty
-take sth. off
-wretched
-peculiar
-rip
-feedback
-make (sth.) out
-smooth
-denial
-wary
-exasperate
-beverage
-as for
-semblance
-notify
-magistrate
-transform
-mesh
-hatch
-determination
-swamp
-bribe
-blunt
-on no account
-farewell
-jagged
-entangle
-technician
-discriminate
-convenience
-plantation
-swerve
-tamper
-sanitary
-phonetic
-organ
-purity
-relief
-petal
-gratitude
-limp
-extinguish
-proceed
-democracy
-delectable
-readily
-rural
-extreme
-herd
-extract
-trauma
-set in
-latent
-indigenous
-parliament
-prestige
-trail
-thermometer
-amateur
-get nowhere
-saturate
-nowhere
-attack
-impair
-beneficial
-odyssey
-at its best
-vain
-cut across
-cocaine
-rescue
-fluid
-wreck
-hold one's ground
-physiological
-proclaim
-make the most of
-norm
-thigh
-applicant
-devastate
-archaic
-inventory
-tacit
-concentrate
-fall back on
-porous
-neutralize
-initial
-shovel
-conspicuous
-come on
-expedient
-find fault with
-swarm
-indignant
-get over
-splendid
-trend
-towel
-unconditional
-architect
-entrepreneur
-dawn
-abound
-hawk
-outweigh
-odor
-bang
-thesis
-sheet
-contradict
-barometer
-harsh
-humble
-evacuate
-versed
-uncalled-for
-orientate oneself
-paddle
-kin
-antibiotic
-alter
-hard and fast
-fellowship
-radiate
-unify
-complex
-climax
-threshold
-molecule
-trifle
-sacred
-bring back
-transmission
-on the air
-bend
-gesture
-take sb. out
-resource
-motto
-crooked
-canvas
-mar
-casualty
-undue
-affirm
-prospect
-magnanimous
-grim
-leak
-coverage
-quarry
-crisp
-orderly
-obstinate
-raid
-bother
-hum
-flutter
-artery
-dial
-doom
-maritime
-cape
-persecute
-ongoing
-bulb
-delinquency
-prompt
-squeeze
-undertake
-erratic
-possession
-contend
-metaphor
-parachute
-horizon
-parasite
-inhabit
-overdue
-pessimism
-opinion
-omit
-pilot
-in one
-faith
-port
-culminate
-blast
-betray
-sociology
-to one's face
-prospectus
-protein
-annuity
-stand by sth.
-evoke
-temptation
-petty
-convict
-gross
-title
-arise
-harmony
-ferry
-upbringing
-hand sth. down to sb.
-cunning
-check in
-dramatic
-triumph
-mitigate
-reign
-flake
-Fahrenheit
-painstaking
-on time
-disrupt
-bacterium
-shrink
-lens
-strait
-spokesman
-stoop
-platform
-addict
-mall
-bind
-pigment
-prevalent
-flask
-predecessor
-suppress
-focus
-pour
-come over sb.
-dispose
-launch
-single out
-story
-likelihood
-itinerary
-calendar
-come up
-exceed
-substantiate
-sensitive
-goad
-hold on
-look one's best
-vanish
-hygiene
-renowned
-bitumen
-get down to business
-preach
-convention
-go round
-timely
-hang on
-vulnerable
-policy
-translucent
-roam
-sack
-confine
-circumstance
-go on about sth.
-balcony
-keep away
-grease
-assert
-logic
-slap
-lottery
-ruffle
-embark
-embassy
-accumulate
-carve
-constant
-armour
-slice
-initiate
-soak
-proficiency
-spectator
-cork
-phobia
-heave
-sour
-nourishment
-evaporate
-dynamic
-incipient
-pants
-redeem
-lay bare
-cast sb. aside
-default
-stretch
-monarchy
-hound
-sow
-classify
-board
-coordinate
-unconscious
-bookcase
-do away with
-devote
-benefit
-stereotype
-plateau
-contemplate
-crevice
-pathos
-cosmopolitan
-antecedent
-throng
-frugal
-specimen
-isle
-prescribe
-cannon
-recipient
-mansion
-cement
-frantic
-civic
-lucid
-maltreat
-fade
-scrutiny
-stubborn
-revelation
-erect
-mission
-column
-structural
-tide
-loyal
-persevere
-bound
-inspire
-committee
-factor
-making
-dome
-critical
-throat
-pin
-psychiatry
-inert
-sprawl
-lace
-melancholy
-ambition
-navigable
-retail
-obstruct
-plot
-guideline
-fist
-aviation
-bounce
-fascinate
-competition
-jumble
-privilege
-freak
-ceremony
-sovereign
-frustrate
-vacant
-spur
-resort
-pant
-dub
-shock
-summit
-inundate
-horrible
-dissolve
-ban
-challenge
-tilt
-eclipse
-abuse
-sufficient
-dip
-float
-absorb
-fragment
-crawl
-layman
-shrug
-offset
-reassure
-hedge
-fetch
-quota
-profile
-dense
-album
-original
-gush
-obscure
-conceive
-dimension
-spiral
-trait
-procedure
-impressive
-block
-penalty
-represent
-coupon
-decent
-offer
-adequate
+- denomination
+- cardinal
+- recruit
+- aspire
+- ideal
+- be on good terms with sb.
+- bargain
+- bulk
+- come upon
+- bring about
+- staff
+- refugee
+- warehouse
+- perfume
+- economic
+- doctrine
+- substitute
+- outright
+- withdraw
+- quiver
+- revive
+- web
+- Christian
+- microbe
+- chaste
+- complement
+- discord
+- devour
+- series
+- pervade
+- astronomy
+- forecast
+- proxy
+- appliance
+- opaque
+- disdain
+- misdeed
+- set on sb.
+- synchronize
+- opportunity
+- mandatory
+- pesticide
+- dreary
+- brood
+- corpse
+- faculty
+- shelter
+- get somewhere
+- deliver
+- shell
+- tinge
+- bet
+- excursion
+- precious
+- zeal
+- specialize
+- corps
+- set sth. back
+- ridge
+- assault
+- fling
+- bolt
+- degenerate
+- mackintosh
+- differentiate
+- stroke
+- collide
+- naive
+- swallow
+- turmoil
+- hysterical
+- consumption
+- come to nothing
+- say to oneself
+- corrupt
+- tract
+- persist
+- famine
+- shift
+- cane
+- junior
+- agency
+- toddler
+- explode
+- conjunction
+- ecology
+- crash
+- look round
+- ponderous
+- bookkeeper
+- council
+- slim
+- divert
+- variable
+- request
+- assign
+- constituent
+- realm
+- illuminate
+- peril
+- puncture
+- spin
+- elderly
+- potent
+- junction
+- jungle
+- provided
+- imminent
+- doubtful
+- stand by sb.
+- console
+- rise to the occasion
+- skip
+- grid
+- bandage
+- associate
+- antagonism
+- perspire
+- make up for
+- make up with sb.
+- segregate
+- dingy
+- distill
+- quaint
+- bless
+- conscious
+- offend
+- lax
+- haven
+- give sth. off
+- elated
+- cafe
+- take stock of
+- routine
+- pace
+- curve
+- contempt
+- shanty
+- take sth. off
+- wretched
+- peculiar
+- rip
+- feedback
+- make (sth.) out
+- smooth
+- denial
+- wary
+- exasperate
+- beverage
+- as for
+- semblance
+- notify
+- magistrate
+- transform
+- mesh
+- hatch
+- determination
+- swamp
+- bribe
+- blunt
+- on no account
+- farewell
+- jagged
+- entangle
+- technician
+- discriminate
+- convenience
+- plantation
+- swerve
+- tamper
+- sanitary
+- phonetic
+- organ
+- purity
+- relief
+- petal
+- gratitude
+- limp
+- extinguish
+- proceed
+- democracy
+- delectable
+- readily
+- rural
+- extreme
+- herd
+- extract
+- trauma
+- set in
+- latent
+- indigenous
+- parliament
+- prestige
+- trail
+- thermometer
+- amateur
+- get nowhere
+- saturate
+- nowhere
+- attack
+- impair
+- beneficial
+- odyssey
+- at its best
+- vain
+- cut across
+- cocaine
+- rescue
+- fluid
+- wreck
+- hold one's ground
+- physiological
+- proclaim
+- make the most of
+- norm
+- thigh
+- applicant
+- devastate
+- archaic
+- inventory
+- tacit
+- concentrate
+- fall back on
+- porous
+- neutralize
+- initial
+- shovel
+- conspicuous
+- come on
+- expedient
+- find fault with
+- swarm
+- indignant
+- get over
+- splendid
+- trend
+- towel
+- unconditional
+- architect
+- entrepreneur
+- dawn
+- abound
+- hawk
+- outweigh
+- odor
+- bang
+- thesis
+- sheet
+- contradict
+- barometer
+- harsh
+- humble
+- evacuate
+- versed
+- uncalled-for
+- orientate oneself
+- paddle
+- kin
+- antibiotic
+- alter
+- hard and fast
+- fellowship
+- radiate
+- unify
+- complex
+- climax
+- threshold
+- molecule
+- trifle
+- sacred
+- bring back
+- transmission
+- on the air
+- bend
+- gesture
+- take sb. out
+- resource
+- motto
+- crooked
+- canvas
+- mar
+- casualty
+- undue
+- affirm
+- prospect
+- magnanimous
+- grim
+- leak
+- coverage
+- quarry
+- crisp
+- orderly
+- obstinate
+- raid
+- bother
+- hum
+- flutter
+- artery
+- dial
+- doom
+- maritime
+- cape
+- persecute
+- ongoing
+- bulb
+- delinquency
+- prompt
+- squeeze
+- undertake
+- erratic
+- possession
+- contend
+- metaphor
+- parachute
+- horizon
+- parasite
+- inhabit
+- overdue
+- pessimism
+- opinion
+- omit
+- pilot
+- in one
+- faith
+- port
+- culminate
+- blast
+- betray
+- sociology
+- to one's face
+- prospectus
+- protein
+- annuity
+- stand by sth.
+- evoke
+- temptation
+- petty
+- convict
+- gross
+- title
+- arise
+- harmony
+- ferry
+- upbringing
+- hand sth. down to sb.
+- cunning
+- check in
+- dramatic
+- triumph
+- mitigate
+- reign
+- flake
+- Fahrenheit
+- painstaking
+- on time
+- disrupt
+- bacterium
+- shrink
+- lens
+- strait
+- spokesman
+- stoop
+- platform
+- addict
+- mall
+- bind
+- pigment
+- prevalent
+- flask
+- predecessor
+- suppress
+- focus
+- pour
+- come over sb.
+- dispose
+- launch
+- single out
+- story
+- likelihood
+- itinerary
+- calendar
+- come up
+- exceed
+- substantiate
+- sensitive
+- goad
+- hold on
+- look one's best
+- vanish
+- hygiene
+- renowned
+- bitumen
+- get down to business
+- preach
+- convention
+- go round
+- timely
+- hang on
+- vulnerable
+- policy
+- translucent
+- roam
+- sack
+- confine
+- circumstance
+- go on about sth.
+- balcony
+- keep away
+- grease
+- assert
+- logic
+- slap
+- lottery
+- ruffle
+- embark
+- embassy
+- accumulate
+- carve
+- constant
+- armour
+- slice
+- initiate
+- soak
+- proficiency
+- spectator
+- cork
+- phobia
+- heave
+- sour
+- nourishment
+- evaporate
+- dynamic
+- incipient
+- pants
+- redeem
+- lay bare
+- cast sb. aside
+- default
+- stretch
+- monarchy
+- hound
+- sow
+- classify
+- board
+- coordinate
+- unconscious
+- bookcase
+- do away with
+- devote
+- benefit
+- stereotype
+- plateau
+- contemplate
+- crevice
+- pathos
+- cosmopolitan
+- antecedent
+- throng
+- frugal
+- specimen
+- isle
+- prescribe
+- cannon
+- recipient
+- mansion
+- cement
+- frantic
+- civic
+- lucid
+- maltreat
+- fade
+- scrutiny
+- stubborn
+- revelation
+- erect
+- mission
+- column
+- structural
+- tide
+- loyal
+- persevere
+- bound
+- inspire
+- committee
+- factor
+- making
+- dome
+- critical
+- throat
+- pin
+- psychiatry
+- inert
+- sprawl
+- lace
+- melancholy
+- ambition
+- navigable
+- retail
+- obstruct
+- plot
+- guideline
+- fist
+- aviation
+- bounce
+- fascinate
+- competition
+- jumble
+- privilege
+- freak
+- ceremony
+- sovereign
+- frustrate
+- vacant
+- spur
+- resort
+- pant
+- dub
+- shock
+- summit
+- inundate
+- horrible
+- dissolve
+- ban
+- challenge
+- tilt
+- eclipse
+- abuse
+- sufficient
+- dip
+- float
+- absorb
+- fragment
+- crawl
+- layman
+- shrug
+- offset
+- reassure
+- hedge
+- fetch
+- quota
+- profile
+- dense
+- album
+- original
+- gush
+- obscure
+- conceive
+- dimension
+- spiral
+- trait
+- procedure
+- impressive
+- block
+- penalty
+- represent
+- coupon
+- decent
+- offer
+- adequate
