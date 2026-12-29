@@ -2,6 +2,7 @@
 import { nextTick, onBeforeUnmount, onMounted, watch } from 'vue'
 import { useRoute, withBase } from 'vitepress'
 import { dueWrong, recordWrong } from '../wrongbook.js'
+import { getDone, pageProgress, progressLabel, recordDone, setPageTotal } from '../progress.js'
 
 const route = useRoute()
 const cleanups = []
@@ -17,7 +18,9 @@ function pageId() {
 }
 
 function headingTitle(el) {
-  return (el.textContent || '').replace(/\u200b/g, '').replace(/#+\s*$/, '').trim()
+  const clone = el.cloneNode(true)
+  clone.querySelectorAll('.done-badge, .header-anchor').forEach((node) => node.remove())
+  return (clone.textContent || '').replace(/\u200b/g, '').replace(/#+\s*$/, '').trim()
 }
 
 function isQuestionHeading(el) {
@@ -94,6 +97,26 @@ function mountQuestion(heading, page) {
   const status = document.createElement('p')
   status.className = 'wrong-mark__status'
 
+  function paintDone(result) {
+    heading.classList.toggle('is-done-ok', result === 'ok')
+    heading.classList.toggle('is-done-wrong', result === 'wrong')
+    box.classList.toggle('is-done-ok', result === 'ok')
+    box.classList.toggle('is-done-wrong', result === 'wrong')
+    let badge = heading.querySelector('.done-badge')
+    if (!badge) {
+      badge = document.createElement('span')
+      badge.className = 'done-badge'
+      heading.appendChild(badge)
+    }
+    badge.dataset.kind = result
+    badge.textContent = result === 'ok' ? '已做 · 对' : '已做 · 错'
+  }
+
+  function markDone(result) {
+    recordDone(page, id, result)
+    paintDone(result)
+  }
+
   function saveWrong(message) {
     recordWrong({
       id,
@@ -105,8 +128,16 @@ function mountQuestion(heading, page) {
       kind: choice ? 'choice' : 'self',
       href
     })
+    markDone('wrong')
     status.textContent = message || '已记入错题本。明天起按 1、3、7 天复习。'
     status.dataset.kind = 'wrong'
+  }
+
+  const prior = getDone(page, id)
+  if (prior) {
+    paintDone(prior.result)
+    status.textContent = prior.result === 'ok' ? '已做 · 正确' : '已做 · 错误'
+    status.dataset.kind = prior.result === 'ok' ? 'ok' : 'wrong'
   }
 
   if (choice) {
@@ -137,6 +168,7 @@ function mountQuestion(heading, page) {
         return
       }
       if (picked === letter) {
+        markDone('ok')
         status.textContent = '正确。'
         status.dataset.kind = 'ok'
       } else {
@@ -151,6 +183,7 @@ function mountQuestion(heading, page) {
     ok.className = 'wrong-mark__btn'
     ok.textContent = '做对了'
     ok.addEventListener('click', () => {
+      markDone('ok')
       status.textContent = '已记下：本题做对。'
       status.dataset.kind = 'ok'
     })
@@ -165,7 +198,11 @@ function mountQuestion(heading, page) {
 
   box.appendChild(status)
   details.insertAdjacentElement('afterend', box)
-  cleanups.push(() => box.remove())
+  cleanups.push(() => {
+    box.remove()
+    heading.classList.remove('is-done-ok', 'is-done-wrong')
+    heading.querySelector('.done-badge')?.remove()
+  })
 }
 
 function mountBanner(root) {
@@ -192,24 +229,108 @@ function enhance() {
   cleanup()
   root.dataset.wrongReady = page
   mountBanner(root)
+  let total = 0
   root.querySelectorAll('h2, h3').forEach((heading) => {
-    if (isQuestionHeading(heading)) mountQuestion(heading, page)
+    if (!isQuestionHeading(heading)) return
+    total += 1
+    mountQuestion(heading, page)
   })
+  setPageTotal(page, total)
+  markOutline(root, page)
+}
+
+function dayFromHref(href) {
+  const decoded = decodeURIComponent(href || '')
+  const m = decoded.match(/(?:^|[/.])(D\d{2})(?:\.html)?(?:$|[?#])/)
+  return m ? m[1] : ''
+}
+
+function paintLink(link, page) {
+  const label = progressLabel(page)
+  const info = pageProgress(page)
+  link.classList.toggle('is-progress-partial', info.done > 0 && !info.complete)
+  link.classList.toggle('is-progress-done', info.complete)
+  let badge = link.querySelector('.dir-progress')
+  if (!label) {
+    badge?.remove()
+    return
+  }
+  if (!badge) {
+    badge = document.createElement('span')
+    badge.className = 'dir-progress'
+    link.appendChild(badge)
+  }
+  badge.textContent = label
+}
+
+function markDirectory() {
+  document.querySelectorAll('.VPSidebar a, .vp-doc a').forEach((link) => {
+    const page = dayFromHref(link.getAttribute('href') || '')
+    if (!page) return
+    const text = (link.textContent || '').replace(/\s+/g, ' ').trim()
+    if (!new RegExp(`^${page}\\b`).test(text) && !text.startsWith(page)) return
+    paintLink(link, page)
+  })
+}
+
+function markOutline(root, page) {
+  const headings = [...root.querySelectorAll('h2, h3')].filter(isQuestionHeading)
+  document.querySelectorAll('.VPDocOutlineItem a, .outline-link').forEach((link) => {
+    const href = link.getAttribute('href') || ''
+    if (!href.startsWith('#')) return
+    const id = decodeURIComponent(href.slice(1))
+    const heading = headings.find((item) => item.id === id)
+    if (!heading) return
+    const title = headingTitle(heading)
+    const record = getDone(page, `${page}:${title}`)
+    link.classList.toggle('is-done-ok', record?.result === 'ok')
+    link.classList.toggle('is-done-wrong', record?.result === 'wrong')
+    let badge = link.querySelector('.dir-progress')
+    if (!record) {
+      badge?.remove()
+      return
+    }
+    if (!badge) {
+      badge = document.createElement('span')
+      badge.className = 'dir-progress'
+      link.appendChild(badge)
+    }
+    badge.textContent = '已做'
+  })
+}
+
+function refreshMarks() {
+  markDirectory()
+  const page = pageId()
+  const root = document.querySelector('.vp-doc')
+  if (page && root) markOutline(root, page)
 }
 
 async function schedule() {
   cleanup()
   await nextTick()
   enhance()
-  if (pageId() && !document.querySelector('.wrong-mark')) {
-    window.setTimeout(enhance, 50)
-  }
+  refreshMarks()
+  window.setTimeout(() => {
+    if (pageId() && !document.querySelector('.wrong-mark')) enhance()
+    refreshMarks()
+  }, 80)
 }
 
-onMounted(schedule)
+function onProgress() {
+  refreshMarks()
+}
+
+onMounted(() => {
+  schedule()
+  window.addEventListener('jg-progress', onProgress)
+})
 watch(() => route.path, schedule)
 
-onBeforeUnmount(cleanup)
+onBeforeUnmount(() => {
+  window.removeEventListener('jg-progress', onProgress)
+  cleanup()
+})
 </script>
 
 <template>

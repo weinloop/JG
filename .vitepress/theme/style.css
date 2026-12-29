@@ -207,6 +207,13 @@
   font-weight: 600;
 }
 
+.practice-today-progress {
+  display: inline-block;
+  margin-left: 0.75rem;
+  font-weight: 650;
+  color: var(--vp-c-brand-1);
+}
+
 .wrong-due-banner {
   margin: 0.8rem 0 1rem;
   padding: 0.65rem 0.8rem;
@@ -308,4 +315,64 @@
   .wrong-review__layout {
     grid-template-columns: 1fr;
   }
+}
+
+.vp-doc h2.is-done-ok,
+.vp-doc h3.is-done-ok {
+  color: var(--vp-c-green-1, #18794e);
+}
+
+.vp-doc h2.is-done-wrong,
+.vp-doc h3.is-done-wrong {
+  color: var(--vp-c-danger-1, #b42318);
+}
+
+.done-badge,
+.dir-progress {
+  display: inline-block;
+  margin-left: 0.45rem;
+  padding: 0.05rem 0.4rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 650;
+  vertical-align: middle;
+}
+
+.done-badge[data-kind='ok'],
+.VPSidebar a.is-progress-done .dir-progress,
+.vp-doc a.is-progress-done .dir-progress,
+.outline-link.is-done-ok .dir-progress {
+  background: color-mix(in srgb, var(--vp-c-green-1, #18794e) 16%, transparent);
+  color: var(--vp-c-green-1, #18794e);
+}
+
+.done-badge[data-kind='wrong'],
+.outline-link.is-done-wrong .dir-progress {
+  background: color-mix(in srgb, var(--vp-c-danger-1, #b42318) 14%, transparent);
+  color: var(--vp-c-danger-1, #b42318);
+}
+
+.VPSidebar a.is-progress-partial .dir-progress,
+.vp-doc a.is-progress-partial .dir-progress {
+  background: color-mix(in srgb, var(--vp-c-brand-1) 14%, transparent);
+  color: var(--vp-c-brand-1);
+}
+
+.VPSidebar a.is-progress-done,
+.vp-doc a.is-progress-done {
+  color: var(--vp-c-green-1, #18794e);
+}
+
+.wrong-mark.is-done-ok,
+.wrong-mark.is-done-wrong {
+  padding: 0.35rem 0.45rem;
+  border-radius: 8px;
+}
+
+.wrong-mark.is-done-ok {
+  background: color-mix(in srgb, var(--vp-c-green-1, #18794e) 8%, transparent);
+}
+
+.wrong-mark.is-done-wrong {
+  background: color-mix(in srgb, var(--vp-c-danger-1, #b42318) 8%, transparent);
 }

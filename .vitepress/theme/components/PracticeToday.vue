@@ -1,11 +1,28 @@
 <script setup>
-import { computed, onMounted, ref } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { withBase } from 'vitepress'
 import { dueWrong } from '../wrongbook.js'
+import { progressLabel } from '../progress.js'
 
 const dueCount = ref(0)
+const todayProgress = ref('')
+let syncProgress = () => {}
 onMounted(() => {
   dueCount.value = dueWrong().length
+  syncProgress = () => {
+    const today = todayCN()
+    if (today > P1_END) {
+      todayProgress.value = ''
+      return
+    }
+    const day = today < P1_START ? 1 : Math.round((Date.parse(today) - Date.parse(P1_START)) / 86400000) + 1
+    todayProgress.value = progressLabel(`D${String(day).padStart(2, '0')}`)
+  }
+  syncProgress()
+  window.addEventListener('jg-progress', syncProgress)
+})
+onBeforeUnmount(() => {
+  window.removeEventListener('jg-progress', syncProgress)
 })
 
 const P1_START = '2026-12-30'
@@ -85,6 +102,7 @@ const info = computed(() => {
     <p class="practice-today-label">{{ info.label }}</p>
     <p class="practice-today-detail">{{ info.detail }}</p>
     <a class="practice-today-link" :href="info.href">{{ info.action }}</a>
+    <span v-if="todayProgress" class="practice-today-progress">{{ todayProgress }}</span>
     <a class="practice-today-review" :href="withBase('/练习/错题复习.html')">
       错题复习{{ dueCount ? ` · 今日到期 ${dueCount}` : '' }}
     </a>
