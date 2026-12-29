@@ -2,21 +2,26 @@
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { withBase } from 'vitepress'
 import { dueWrong } from '../wrongbook.js'
-import { progressLabel } from '../progress.js'
+import { pageProgress, progressLabel } from '../progress.js'
+import { isLearned } from '../learned.js'
+import { caseDays, comprehensiveDays, essayDays } from '../practice-catalog.js'
 
 const dueCount = ref(0)
 const todayProgress = ref('')
+const tick = ref(0)
 let syncProgress = () => {}
+
 onMounted(() => {
   dueCount.value = dueWrong().length
   syncProgress = () => {
+    tick.value += 1
     const today = todayCN()
     if (today > P1_END) {
       todayProgress.value = ''
       return
     }
     const day = today < P1_START ? 1 : Math.round((Date.parse(today) - Date.parse(P1_START)) / 86400000) + 1
-    todayProgress.value = progressLabel(`D${String(day).padStart(2, '0')}`)
+    todayProgress.value = progressLabel(`DZ${String(day).padStart(2, '0')}`)
   }
   syncProgress()
   window.addEventListener('jg-progress', syncProgress)
@@ -40,18 +45,16 @@ const info = computed(() => {
   const today = todayCN()
   if (today < P1_START) {
     return {
-      label: '尚未开练',
-      detail: `计划从 ${P1_START} 开始，每天 30 题。可先打开 D01 预览。`,
-      href: withBase('/练习/D01.html'),
-      action: '打开 D01'
+      label: '尚未学习',
+      detail: `综合计划从 ${P1_START} 开始。每科只列当前未学的一天。`
     }
   }
   if (today <= P1_END) {
     const day = Math.round((Date.parse(today) - Date.parse(P1_START)) / 86400000) + 1
-    const id = `D${String(day).padStart(2, '0')}`
+    const id = `DZ${String(day).padStart(2, '0')}`
     return {
       label: `今日 ${id}`,
-      detail: `${today} · 按章一遍 · 30 题`,
+      detail: `${today} · 按章一遍 · 30 题。每科当前未学见下方。`,
       href: withBase(`/练习/${id}.html`),
       action: `开始 ${id}`
     }
@@ -90,10 +93,38 @@ const info = computed(() => {
   }
   return {
     label: '本轮计划已结束',
-    detail: '可从目录重做 D01–D27，或回错题本。',
+    detail: '可从目录重做，或回错题本。每科当前未学见下方。',
     href: withBase('/练习/'),
     action: '回到练习目录'
   }
+})
+
+function nextEntry(days, pending) {
+  const found = days.find(([id]) => pending(id))
+  if (!found) return null
+  const [id, title] = found
+  return { id, title, href: withBase(`/练习/${id}.html`) }
+}
+
+const unlearned = computed(() => {
+  tick.value
+  return [
+    {
+      name: '综合',
+      item: nextEntry(comprehensiveDays, (id) => !pageProgress(id).complete)
+    },
+    {
+      name: '案例',
+      item: nextEntry(caseDays.filter(([id]) => Number(id.slice(2)) <= 28), (id) => !isLearned(id))
+    },
+    {
+      name: '论文',
+      item: nextEntry(essayDays, (id) => !isLearned(id))
+    }
+  ].map((group) => ({
+    ...group,
+    note: group.name === '综合' && group.item ? progressLabel(group.item.id) : ''
+  }))
 })
 </script>
 
@@ -101,10 +132,18 @@ const info = computed(() => {
   <div class="practice-today">
     <p class="practice-today-label">{{ info.label }}</p>
     <p class="practice-today-detail">{{ info.detail }}</p>
-    <a class="practice-today-link" :href="info.href">{{ info.action }}</a>
-    <span v-if="todayProgress" class="practice-today-progress">{{ todayProgress }}</span>
+    <a v-if="info.href" class="practice-today-link" :href="info.href">{{ info.action }}</a>
+    <span v-if="info.href && todayProgress" class="practice-today-progress">{{ todayProgress }}</span>
     <a class="practice-today-review" :href="withBase('/练习/错题复习.html')">
       错题复习{{ dueCount ? ` · 今日到期 ${dueCount}` : '' }}
     </a>
+    <div class="practice-unlearned">
+      <p v-for="group in unlearned" :key="group.name" class="practice-unlearned-row">
+        <span class="practice-unlearned-title">{{ group.name }}</span>
+        <a v-if="group.item" :href="group.item.href">{{ group.item.id }} {{ group.item.title }}</a>
+        <span v-else class="practice-unlearned-empty">已学完</span>
+        <span v-if="group.note" class="practice-unlearned-note">{{ group.note }}</span>
+      </p>
+    </div>
   </div>
 </template>

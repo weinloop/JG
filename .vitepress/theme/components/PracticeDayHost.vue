@@ -3,6 +3,7 @@ import { nextTick, onBeforeUnmount, onMounted, watch } from 'vue'
 import { useRoute, withBase } from 'vitepress'
 import { dueWrong, recordWrong } from '../wrongbook.js'
 import { getDone, pageProgress, progressLabel, recordDone, setPageTotal } from '../progress.js'
+import { isLearned, setLearned } from '../learned.js'
 
 const route = useRoute()
 const cleanups = []
@@ -13,7 +14,12 @@ function currentPath() {
 }
 
 function pageId() {
-  const m = currentPath().match(/\/练习\/(D\d+)/)
+  const m = currentPath().match(/\/练习\/(DZ\d+)/)
+  return m ? m[1] : ''
+}
+
+function learnPageId() {
+  const m = currentPath().match(/\/练习\/((?:DA|DL)\d+)/)
   return m ? m[1] : ''
 }
 
@@ -73,7 +79,10 @@ function parseOptions(nodes) {
 function cleanup() {
   cleanups.splice(0).forEach((fn) => fn())
   const root = document.querySelector('.vp-doc')
-  if (root) delete root.dataset.wrongReady
+  if (root) {
+    delete root.dataset.wrongReady
+    delete root.dataset.learnReady
+  }
 }
 
 function mountQuestion(heading, page) {
@@ -220,13 +229,49 @@ function mountBanner(root) {
   cleanups.push(() => banner.remove())
 }
 
+function mountLearn(root, page) {
+  const box = document.createElement('p')
+  box.className = 'learn-mark'
+  const button = document.createElement('button')
+  button.type = 'button'
+  const paint = () => {
+    const learned = isLearned(page)
+    button.textContent = learned ? '已学 · 点击取消' : '标记已学'
+    button.classList.toggle('is-learned', learned)
+    root.classList.toggle('is-page-learned', learned)
+  }
+  button.addEventListener('click', () => {
+    setLearned(page, !isLearned(page))
+    paint()
+  })
+  box.appendChild(button)
+  const hint = document.createElement('span')
+  hint.textContent = '看完本页后标记，记录留在本机。'
+  box.appendChild(hint)
+  const first = root.querySelector('h1')
+  if (first) first.insertAdjacentElement('afterend', box)
+  else root.prepend(box)
+  paint()
+  cleanups.push(() => {
+    box.remove()
+    root.classList.remove('is-page-learned')
+  })
+}
+
 function enhance() {
-  const page = pageId()
   const root = document.querySelector('.vp-doc')
   if (!root) return
-  if (!page) return
-  if (root.dataset.wrongReady === page && root.querySelector('.wrong-mark')) return
+  const page = pageId()
+  const learnPage = learnPageId()
+  if (!page && !learnPage) return
+  if (page && root.dataset.wrongReady === page && root.querySelector('.wrong-mark')) return
+  if (learnPage && root.dataset.learnReady === learnPage && root.querySelector('.learn-mark')) return
   cleanup()
+  if (learnPage) {
+    root.dataset.learnReady = learnPage
+    mountLearn(root, learnPage)
+    return
+  }
   root.dataset.wrongReady = page
   mountBanner(root)
   let total = 0
@@ -241,15 +286,16 @@ function enhance() {
 
 function dayFromHref(href) {
   const decoded = decodeURIComponent(href || '')
-  const m = decoded.match(/(?:^|[/.])(D\d{2})(?:\.html)?(?:$|[?#])/)
+  const m = decoded.match(/(?:^|[/.])((?:DZ|DA|DL)\d{2})(?:\.html)?(?:$|[?#])/)
   return m ? m[1] : ''
 }
 
 function paintLink(link, page) {
-  const label = progressLabel(page)
-  const info = pageProgress(page)
-  link.classList.toggle('is-progress-partial', info.done > 0 && !info.complete)
-  link.classList.toggle('is-progress-done', info.complete)
+  const learnedPage = /^(?:DA|DL)\d+$/.test(page)
+  const label = learnedPage ? (isLearned(page) ? '已学' : '') : progressLabel(page)
+  const info = learnedPage ? null : pageProgress(page)
+  link.classList.toggle('is-progress-partial', Boolean(info && info.done > 0 && !info.complete))
+  link.classList.toggle('is-progress-done', learnedPage ? isLearned(page) : Boolean(info?.complete))
   let badge = link.querySelector('.dir-progress')
   if (!label) {
     badge?.remove()
@@ -265,6 +311,7 @@ function paintLink(link, page) {
 
 function markDirectory() {
   document.querySelectorAll('.VPSidebar a, .vp-doc a').forEach((link) => {
+    if (link.closest('.practice-unlearned')) return
     const page = dayFromHref(link.getAttribute('href') || '')
     if (!page) return
     const text = (link.textContent || '').replace(/\s+/g, ' ').trim()
@@ -313,6 +360,7 @@ async function schedule() {
   refreshMarks()
   window.setTimeout(() => {
     if (pageId() && !document.querySelector('.wrong-mark')) enhance()
+    if (learnPageId() && !document.querySelector('.learn-mark')) enhance()
     refreshMarks()
   }, 80)
 }

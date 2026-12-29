@@ -34,9 +34,11 @@ function collectMarkdown(dir, urlPrefix) {
         })
       }
     } else if (entry.name.endsWith('.md')) {
+      const text = stripMd(entry.name)
+      if (/^D\d+$/.test(text) || /^\d{4}-\d{2}-\d{2}-/.test(text)) continue
       result.push({
-        text: stripMd(entry.name),
-        link: `${urlPrefix}${stripMd(entry.name)}.html`
+        text,
+        link: `${urlPrefix}${text}.html`
       })
     }
   }
@@ -48,11 +50,18 @@ function sectionSidebar(section) {
   const items = collectMarkdown(path.join(projectRoot, section), `/${section}/`)
   if (section === 'EN') items.reverse()
   if (section === '练习') {
-    const days = items.filter((item) => /^D\d+/.test(item.text || ''))
+    const pick = (prefix) => items
+      .filter((item) => new RegExp(`^${prefix}\\d+`).test(item.text || ''))
+      .sort((a, b) => a.text.localeCompare(b.text, 'en'))
     const review = items.filter((item) => item.text === '错题复习')
-    const rest = items.filter((item) => !/^D\d+/.test(item.text || '') && item.text !== '错题复习')
-    days.sort((a, b) => a.text.localeCompare(b.text, 'en'))
-    return [...days, ...review, ...rest]
+    const rest = items.filter((item) => !/^(DZ|DA|DL)\d+/.test(item.text || '') && item.text !== '错题复习')
+    return [
+      { text: '综合', collapsible: true, collapsed: false, items: pick('DZ') },
+      { text: '案例', collapsible: true, collapsed: false, items: pick('DA') },
+      { text: '论文', collapsible: true, collapsed: false, items: pick('DL') },
+      ...review,
+      ...rest
+    ]
   }
   return items
 }

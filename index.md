@@ -33,7 +33,7 @@ hero:
 features:
   - icon: 🗓️
     title: 练习
-    details: 综合知识每日 30 题。按章一遍、错题计算、套卷拆练与弱项轮转，从 2026-12-30 起执行。
+    details: 综合 DZ、案例 DA、论文 DL 的每日学习入口。案例先看卡片，论文按日背诵，综合按章 30 题。
     link: /练习/
   - icon: 🧠
     title: 综合精讲

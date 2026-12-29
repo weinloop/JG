@@ -207,6 +207,59 @@
   font-weight: 600;
 }
 
+.practice-unlearned {
+  display: grid;
+  gap: 0.45rem;
+  margin-top: 1rem;
+}
+
+.practice-unlearned-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem 0.7rem;
+  margin: 0;
+}
+
+.practice-unlearned-title {
+  min-width: 2.5rem;
+  font-weight: 650;
+}
+
+.practice-unlearned-note,
+.practice-unlearned-empty {
+  color: var(--vp-c-text-2);
+}
+
+.learn-mark {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0.8rem 0 1rem;
+}
+
+.learn-mark button {
+  border: 1px solid var(--vp-c-brand-1);
+  border-radius: 6px;
+  background: var(--vp-c-brand-1);
+  color: #fff;
+  padding: 0.3rem 0.75rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.learn-mark button.is-learned {
+  background: color-mix(in srgb, var(--vp-c-green-1, #18794e) 16%, transparent);
+  border-color: var(--vp-c-green-1, #18794e);
+  color: var(--vp-c-green-1, #18794e);
+}
+
+.learn-mark span {
+  color: var(--vp-c-text-2);
+  font-size: 0.9rem;
+}
+
 .practice-today-progress {
   display: inline-block;
   margin-left: 0.75rem;

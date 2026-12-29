@@ -13,11 +13,29 @@ export function addDays(iso, days) {
   return dt.toISOString().slice(0, 10)
 }
 
+function migrateWrong(all) {
+  let changed = false
+  const next = {}
+  for (const item of Object.values(all)) {
+    const id = String(item.id || '').replace(/^D(\d{2}):/, 'DZ$1:')
+    const page = String(item.page || '').replace(/^D(\d{2})$/, 'DZ$1')
+    const href = String(item.href || '').replace(/\/练习\/D(\d{2})(?=\.html|\/|$|#|\?)/, '/练习/DZ$1')
+    if (id !== item.id || page !== item.page || href !== item.href) changed = true
+    next[id] = { ...item, id, page, href }
+  }
+  return changed ? next : all
+}
+
 function readAll() {
   if (typeof window === 'undefined') return {}
   try {
     const raw = localStorage.getItem(STORE_KEY)
-    return raw ? JSON.parse(raw) : {}
+    const data = raw ? JSON.parse(raw) : {}
+    const migrated = migrateWrong(data)
+    if (migrated !== data) {
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(migrated)) } catch { /* ignore */ }
+    }
+    return migrated
   } catch {
     return {}
   }
