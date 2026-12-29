@@ -27,3 +27,16 @@
 **A:** One young member of the **staff** **quivered** as she read the rollback steps. **Quiver** means to shake slightly, from fear, cold, or nerves; a quiver is also a case for arrows. "Congratulations on spotting the missing backup," Alex told her. You never know who will save the release.
 
 **B:** Remind me to read checklists twice. Let me say the ten in one breath: **substitute**, **withdraw**, **quiver**, **warehouse**, **economic**, **doctrine**, **perfume**, **refugee**, **outright**, and **staff**.
+
+## Word check (US pronunciation)
+
+- **staff** /stæf/ — the people who work for an organization; to provide workers for a place.
+- **refugee** /ˌrefjuˈdʒiː/ — a person forced to leave their home, often because of war or persecution.
+- **warehouse** /ˈwerhaʊs/ — a large building for storing goods; in IT, a system that stores data for analysis.
+- **perfume** /pərˈfjuːm/ — a liquid with a pleasant smell, used on the skin.
+- **economic** /ˌiːkəˈnɑːmɪk/ — relating to money, costs, or the production and use of goods.
+- **doctrine** /ˈdɑːktrɪn/ — a stated set of beliefs or rules that guides a group or organization.
+- **substitute** /ˈsʌbstɪtuːt/ — to use one person or thing in place of another; a replacement.
+- **outright** /ˈaʊtraɪt/ — complete and direct, with no qualification; immediately and fully.
+- **withdraw** /wɪðˈdrɔː/ — to take back a plan or statement, pull back, or take money out of an account.
+- **quiver** /ˈkwɪvər/ — to shake slightly, often from fear, cold, or nerves; a case for holding arrows.

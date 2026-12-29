@@ -31,3 +31,16 @@
 **A:** He cut the scope and kept the core. By December the site worked, and relief **pervaded** the office — **pervade** means to spread through every part.
 
 **B:** Let me put the ten into one sentence: a **Christian** charity **revived** its **web** site with a **chaste** design, where clean **microbe** reports would **complement** the old tool, even as **discord** and heavy manuals **devoured** the team's time — until calm **pervaded** the office, after a **series** of small fixes.
+
+## Word check (US pronunciation)
+
+- **revive** /rɪˈvaɪv/ — to bring something back to life, use, or strength.
+- **web** /web/ — the World Wide Web; also a net or a connected set of links.
+- **Christian** /ˈkrɪstʃən/ — relating to Jesus Christ or the Christian faith; a follower of Christianity.
+- **microbe** /ˈmaɪkroʊb/ — a very small living thing, such as a bacterium, usually visible only under a microscope.
+- **chaste** /tʃeɪst/ — plain, simple, and free from decoration or excess.
+- **complement** /ˈkɑːmplɪment/ (verb) — to add to something so that it becomes more complete or useful.
+- **discord** /ˈdɪskɔːrd/ — disagreement or lack of harmony; also a popular chat platform.
+- **devour** /dɪˈvaʊər/ — to eat quickly and eagerly; also to read or consume something greedily.
+- **series** /ˈsɪriːz/ — a number of related events or items arranged in order.
+- **pervade** /pərˈveɪd/ — to spread through every part of a place, group, or feeling.
