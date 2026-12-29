@@ -6,7 +6,7 @@ A small collection of English lessons built around selected vocabulary. Each pie
 
 > **Earlier words:** <a href="https://weinloop.github.io/JG/EN/history-quiz.html" target="_blank" rel="noopener">Earlier Vocabulary — 289 words before the daily lessons</a> — 26 dated groups (2026-10-29 to 2026-12-02), each word tested the same way with examples, hidden answers, and study notes.
 
-> **Full word list:** [EN Vocabulary List — all 559 words learned so far](/EN/vocabulary) — grouped by date with US pronunciation, English meanings, and example sentences.
+> **Full word list:** [EN Vocabulary List — all 559 words learned so far](/EN/vocabulary)
 
 - [2026-12-29 · The Cardinal Rule](/EN/2026-12-29-The-Cardinal-Rule) — a teacher-style lesson introducing ten words through an IT manager's upgrade of a multi-faith charity's donation platform.
 - [2026-12-29 · On Good Terms with the Team](/EN/2026-12-29-On-Good-Terms-with-the-Team) — a teacher–student dialogue explaining the same ten words through that charity delivery story.
