@@ -1,3 +1,13 @@
+- ransom
+- monetary
+- audit
+- elevate
+- wrap
+- liable
+- in time
+- chaos
+- set out
+- authority
 - denomination
 - cardinal
 - recruit
